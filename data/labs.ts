@@ -7,7 +7,8 @@ export interface Lab {
   technologies: string[];
   features: string[];
   pdf: string;
-  icon: "server" | "network" | "antenna" | "wifi";
+  image: string;
+  icon?: "server" | "network" | "antenna" | "wifi";
 }
 
 export const labs: Lab[] = [
