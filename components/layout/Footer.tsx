@@ -15,36 +15,60 @@ export default function Footer() {
       className="
         relative
         overflow-hidden
-        bg-black
         border-t
         border-white/5
-        pt-24
-        pb-10
+        bg-black
+        pt-20
+        pb-8
+        sm:pt-24
+        sm:pb-10
       "
     >
       {/* Glow */}
 
       <div
         className="
+          pointer-events-none
           absolute
           bottom-0
           left-1/2
+          h-[450px]
+          w-[450px]
           -translate-x-1/2
-          w-[700px]
-          h-[700px]
           rounded-full
           bg-[#7B4F35]/10
-          blur-[180px]
+          blur-[140px]
+
+          sm:h-[600px]
+          sm:w-[600px]
+
+          lg:h-[700px]
+          lg:w-[700px]
+          lg:blur-[180px]
         "
       />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6">
+      <div
+        className="
+          relative
+          z-10
+          mx-auto
+          max-w-7xl
+          px-4
+
+          sm:px-6
+          lg:px-8
+        "
+      >
+        {/* Main Footer */}
 
         <div
           className="
             grid
+            gap-12
+
             md:grid-cols-3
-            gap-16
+            md:gap-16
           "
         >
           {/* ABOUT */}
@@ -52,23 +76,30 @@ export default function Footer() {
           <div>
             <h3
               className="
-                text-3xl
+                text-2xl
                 font-bold
                 text-white
+
+                sm:text-3xl
               "
             >
-              Abdoulaye
-
+              Abdoulaye{" "}
               <span className="text-[#C89B7B]">
-                {" "}Bokhit
+                Bokhit
               </span>
             </h3>
 
             <p
               className="
-                mt-6
+                mt-5
+                max-w-md
+                text-sm
+                leading-7
                 text-gray-400
-                leading-8
+
+                sm:mt-6
+                sm:text-base
+                sm:leading-8
               "
             >
               Network • Systems • Cybersecurity Engineer
@@ -83,9 +114,13 @@ export default function Footer() {
           <div>
             <h4
               className="
-                text-xl
+                mb-5
+                text-lg
                 font-semibold
-                mb-6
+                text-white
+
+                sm:mb-6
+                sm:text-xl
               "
             >
               Quick Links
@@ -95,34 +130,60 @@ export default function Footer() {
               className="
                 flex
                 flex-col
-                gap-4
+                gap-3
+                text-sm
                 text-gray-400
+
+                sm:gap-4
+                sm:text-base
               "
             >
               <Link
-                href="#home"
-                className="hover:text-[#C89B7B] transition"
+                href="/#home"
+                className="
+                  transition
+                  hover:text-[#C89B7B]
+                "
               >
                 Home
               </Link>
 
               <Link
-                href="#about"
-                className="hover:text-[#C89B7B] transition"
+                href="/#about"
+                className="
+                  transition
+                  hover:text-[#C89B7B]
+                "
               >
                 About
               </Link>
 
               <Link
-                href="#projects"
-                className="hover:text-[#C89B7B] transition"
+                href="/#projects"
+                className="
+                  transition
+                  hover:text-[#C89B7B]
+                "
               >
                 Projects
               </Link>
 
               <Link
-                href="#contact"
-                className="hover:text-[#C89B7B] transition"
+                href="/#labs"
+                className="
+                  transition
+                  hover:text-[#C89B7B]
+                "
+              >
+                Labs
+              </Link>
+
+              <Link
+                href="/#contact"
+                className="
+                  transition
+                  hover:text-[#C89B7B]
+                "
               >
                 Contact
               </Link>
@@ -134,129 +195,175 @@ export default function Footer() {
           <div>
             <h4
               className="
-                text-xl
+                mb-5
+                text-lg
                 font-semibold
-                mb-6
+                text-white
+
+                sm:mb-6
+                sm:text-xl
               "
             >
               Connect With Me
             </h4>
 
-            <div className="flex gap-5">
+            <div className="flex flex-wrap gap-4 sm:gap-5">
+              {/* EMAIL */}
 
               <a
-                href="mailto:yourmail@gmail.com"
-                target="_blank"
+                href="mailto:abdoulayemahamatbakhit@gmail.com"
+                aria-label="Email"
                 className="
-                  w-14
-                  h-14
-                  rounded-2xl
-                  bg-[#111]
-                  border
-                  border-[#222]
                   flex
+                  h-12
+                  w-12
                   items-center
                   justify-center
-                  text-2xl
+                  rounded-2xl
+                  border
+                  border-[#222]
+                  bg-[#111]
+                  text-xl
                   text-gray-400
-                  hover:text-[#C89B7B]
-                  hover:border-[#7B4F35]
-                  hover:-translate-y-2
                   transition-all
                   duration-500
+                  hover:-translate-y-2
+                  hover:border-[#7B4F35]
+                  hover:text-[#C89B7B]
+
+                  sm:h-14
+                  sm:w-14
+                  sm:text-2xl
                 "
               >
                 <FaEnvelope />
               </a>
 
+              {/* GITHUB */}
+
               <a
-                href="https://github.com/yourgithub"
+                href="https://github.com/abdoulayemahamatbokhit-maker"
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
                 className="
-                  w-14
-                  h-14
-                  rounded-2xl
-                  bg-[#111]
-                  border
-                  border-[#222]
                   flex
+                  h-12
+                  w-12
                   items-center
                   justify-center
-                  text-2xl
+                  rounded-2xl
+                  border
+                  border-[#222]
+                  bg-[#111]
+                  text-xl
                   text-gray-400
-                  hover:text-[#C89B7B]
-                  hover:border-[#7B4F35]
-                  hover:-translate-y-2
                   transition-all
                   duration-500
+                  hover:-translate-y-2
+                  hover:border-[#7B4F35]
+                  hover:text-[#C89B7B]
+
+                  sm:h-14
+                  sm:w-14
+                  sm:text-2xl
                 "
               >
                 <FaGithub />
               </a>
 
+              {/* LINKEDIN */}
+
               <a
-                href="https://linkedin.com/in/yourlinkedin"
+                href="https://www.linkedin.com/in/abdoulaye-mahamat-bokhit-3322792a0"
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
                 className="
-                  w-14
-                  h-14
-                  rounded-2xl
-                  bg-[#111]
-                  border
-                  border-[#222]
                   flex
+                  h-12
+                  w-12
                   items-center
                   justify-center
-                  text-2xl
+                  rounded-2xl
+                  border
+                  border-[#222]
+                  bg-[#111]
+                  text-xl
                   text-gray-400
-                  hover:text-[#C89B7B]
-                  hover:border-[#7B4F35]
-                  hover:-translate-y-2
                   transition-all
                   duration-500
+                  hover:-translate-y-2
+                  hover:border-[#7B4F35]
+                  hover:text-[#C89B7B]
+
+                  sm:h-14
+                  sm:w-14
+                  sm:text-2xl
                 "
               >
                 <FaLinkedin />
               </a>
 
+              {/* WHATSAPP */}
+
               <a
-                href="https://wa.me/235XXXXXXXX"
+                href="https://wa.me/23566765179"
                 target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
                 className="
-                  w-14
-                  h-14
-                  rounded-2xl
-                  bg-[#111]
-                  border
-                  border-[#222]
                   flex
+                  h-12
+                  w-12
                   items-center
                   justify-center
-                  text-2xl
+                  rounded-2xl
+                  border
+                  border-[#222]
+                  bg-[#111]
+                  text-xl
                   text-gray-400
-                  hover:text-[#C89B7B]
-                  hover:border-[#7B4F35]
-                  hover:-translate-y-2
                   transition-all
                   duration-500
+                  hover:-translate-y-2
+                  hover:border-[#7B4F35]
+                  hover:text-[#C89B7B]
+
+                  sm:h-14
+                  sm:w-14
+                  sm:text-2xl
                 "
               >
                 <FaWhatsapp />
               </a>
-
             </div>
-          </div>
 
+            {/* Email text */}
+
+            <p
+              className="
+                mt-6
+                break-all
+                text-sm
+                text-gray-500
+              "
+            >
+              abdoulayemahamatbakhit@gmail.com
+            </p>
+          </div>
         </div>
 
         {/* Divider */}
 
         <div
           className="
-            w-full
+            my-10
             h-px
+            w-full
             bg-white/5
-            my-12
+
+            sm:my-12
           "
         />
 
@@ -266,42 +373,58 @@ export default function Footer() {
           className="
             flex
             flex-col
-            md:flex-row
-            justify-between
             items-center
+            justify-between
             gap-6
+
+            md:flex-row
           "
         >
-          <p className="text-gray-500 text-center">
+          <p
+            className="
+              text-center
+              text-xs
+              leading-6
+              text-gray-500
+
+              sm:text-sm
+            "
+          >
             © 2026 Abdoulaye Mahamat Bokhit.
             All rights reserved.
           </p>
 
+          {/* Back To Top */}
+
           <a
             href="#home"
+            aria-label="Back to top"
             className="
-              w-14
-              h-14
-              rounded-2xl
-              bg-[#111]
-              border
-              border-[#222]
               flex
+              h-12
+              w-12
               items-center
               justify-center
-              text-xl
+              rounded-2xl
+              border
+              border-[#222]
+              bg-[#111]
+              text-lg
               text-gray-400
-              hover:text-[#C89B7B]
-              hover:border-[#7B4F35]
-              hover:-translate-y-2
               transition-all
               duration-500
+              hover:-translate-y-2
+              hover:border-[#7B4F35]
+              hover:text-[#C89B7B]
+
+              sm:h-14
+              sm:w-14
+              sm:text-xl
             "
           >
             <FaArrowUp />
           </a>
         </div>
-
       </div>
     </footer>
   );

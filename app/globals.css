@@ -1,37 +1,54 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ==========================================================
+   GLOBAL VARIABLES
+========================================================== */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
 :root {
   --background: #0B0B0B;
   --surface: #161616;
+
   --primary: #7B4F35;
   --primary-light: #A97142;
+
   --text: #F8F8F8;
   --text-secondary: #B3B3B3;
 }
+
+/* ==========================================================
+   GLOBAL
+========================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* Prevent accidental horizontal overflow */
+
+* {
+  box-sizing: border-box;
+}
+
+/* ==========================================================
+   LINKS & BUTTONS
+========================================================== */
+
+button,
+a {
+  cursor: pointer;
+}
+
+/* ==========================================================
+   PROJECT TECHNOLOGIES SCROLL
+========================================================== */
+
 @keyframes scroll {
   from {
     transform: translateX(0);
@@ -51,9 +68,13 @@ body {
   animation-play-state: paused;
 }
 
+/* ==========================================================
+   MAIN GLOW ANIMATION
+========================================================== */
+
 @keyframes floatGlow {
   0% {
-    transform: translate(-50%, 0px);
+    transform: translate(-50%, 0);
   }
 
   50% {
@@ -61,16 +82,21 @@ body {
   }
 
   100% {
-    transform: translate(-50%, 0px);
+    transform: translate(-50%, 0);
   }
 }
 
 .animate-float-glow {
   animation: floatGlow 10s ease-in-out infinite;
 }
+
+/* ==========================================================
+   HERO IMAGE FLOATING
+========================================================== */
+
 @keyframes floating {
   0% {
-    transform: translateY(0px);
+    transform: translateY(0);
   }
 
   50% {
@@ -78,92 +104,47 @@ body {
   }
 
   100% {
-    transform: translateY(0px);
+    transform: translateY(0);
   }
 }
 
 .animate-floating {
   animation: floating 6s ease-in-out infinite;
 }
-html {
-  scroll-behavior: smooth;
-}
 
-button,
-a {
-  cursor: pointer;
-}
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  overflow-x: hidden;
-}
 /* ==========================================================
-   LABS INFINITE SLIDER
+   MOBILE OPTIMIZATION
 ========================================================== */
 
-.labs-track {
-  display: flex;
-  align-items: stretch;
-  gap: 2rem;
-  width: max-content;
-
-  will-change: transform;
-
-  animation: labs-scroll 35s linear infinite;
-}
-
-.labs-track:hover {
-  animation-play-state: paused;
-}
-
-.labs-item {
-  flex-shrink: 0;
-
-  display: flex;
-}
-
-@keyframes labs-scroll {
-
-  0% {
-    transform: translateX(0);
-  }
-
-  100% {
-    transform: translateX(calc(-50% - 1rem));
-  }
-
-}
-
-/* ==========================
-   Responsive
-========================== */
-
-@media (max-width: 1280px) {
-
-  .labs-track {
-    gap: 1.75rem;
-    animation-duration: 30s;
-  }
-
-}
-
-@media (max-width: 1024px) {
-
-  .labs-track {
-    gap: 1.5rem;
-    animation-duration: 26s;
-  }
-
-}
-
 @media (max-width: 768px) {
-
-  .labs-track {
-    gap: 1rem;
-    animation-duration: 20s;
+  .animate-float-glow {
+    animation-duration: 14s;
   }
 
+  .animate-floating {
+    animation-duration: 8s;
+  }
+
+  .animate-scroll {
+    animation-duration: 15s;
+  }
+}
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

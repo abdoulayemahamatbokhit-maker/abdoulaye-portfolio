@@ -22,10 +22,13 @@ export default function Hero() {
         items-center
       "
     >
-      {/* Grid Background */}
+      {/* =========================
+          GRID BACKGROUND
+      ========================= */}
 
       <div
         className="
+          pointer-events-none
           absolute
           inset-0
           opacity-[0.03]
@@ -35,44 +38,73 @@ export default function Hero() {
         "
       />
 
-      {/* Main Glow */}
+      {/* =========================
+          MAIN GLOW
+      ========================= */}
 
       <div
         className="
+          pointer-events-none
           absolute
-          top-1/2
           left-1/2
+          top-1/2
+          h-[700px]
+          w-[700px]
           -translate-x-1/2
           -translate-y-1/2
-          w-[1200px]
-          h-[1200px]
           rounded-full
           bg-[#7B4F35]/20
-          blur-[200px]
+          blur-[150px]
           animate-float-glow
+
+          sm:h-[900px]
+          sm:w-[900px]
+
+          lg:h-[1200px]
+          lg:w-[1200px]
+          lg:blur-[200px]
         "
       />
+
+      {/* =========================
+          MAIN CONTAINER
+      ========================= */}
 
       <div
         className="
           relative
           z-10
-          max-w-7xl
           mx-auto
-          px-6
           grid
-          lg:grid-cols-2
-          gap-16
+          w-full
+          max-w-7xl
+          grid-cols-1
           items-center
-          pt-24
+          gap-14
+          px-6
+          pb-16
+          pt-32
+
+          sm:gap-16
+          sm:px-8
+          sm:pb-20
+          sm:pt-36
+
+          lg:grid-cols-2
+          lg:gap-16
+          lg:px-8
+          lg:py-24
         "
       >
-        {/* LEFT */}
+
+        {/* =========================
+            LEFT CONTENT
+        ========================= */}
 
         <motion.div
           initial={{
             opacity: 0,
-            x: -80,
+            x: -60,
           }}
           animate={{
             opacity: 1,
@@ -81,85 +113,127 @@ export default function Hero() {
           transition={{
             duration: 0.8,
           }}
+          className="w-full"
         >
-          {/* Badge */}
+
+          {/* =========================
+              BADGE
+          ========================= */}
 
           <div
             className="
               w-fit
-              px-5
-              py-2
+              max-w-full
               rounded-full
               border
               border-[#7B4F35]
               bg-[#7B4F35]/10
+              px-4
+              py-2
+              text-xs
+              tracking-wide
               text-[#C89B7B]
-              mb-8
+
+              sm:px-5
+              sm:text-sm
             "
           >
             AVAILABLE FOR OPPORTUNITIES
           </div>
 
-          {/* Hello */}
+          {/* =========================
+              HELLO
+          ========================= */}
 
           <p
             className="
+              mb-4
+              mt-7
+              text-base
               text-gray-400
-              text-xl
-              mb-5
+
+              sm:mt-8
+              sm:text-xl
             "
           >
             Hello, I'm
           </p>
 
-          {/* Name */}
+          {/* =========================
+              NAME
+          ========================= */}
 
           <h1
-            className="
-              text-5xl
-              md:text-6xl
-              lg:text-7xl
-              font-black
-              leading-[1.05]
-            "
-          >
-            ABDOULAYE
-            <br />
+  className="
+    text-[2.8rem]
+    font-black
+    leading-[0.98]
+    tracking-tight
 
-            <span className="text-[#C89B7B]">
-              MAHAMAT
-            </span>
+    xs:text-[3.2rem]
 
-            <br />
+    sm:text-6xl
+    sm:leading-[1]
 
-            <span className="text-[#C89B7B]">
-              BOKHIT
-            </span>
-          </h1>
+    md:text-7xl
 
-          {/* Subtitle */}
+    lg:text-7xl
+    xl:text-[5.5rem]
+  "
+>
+  ABDOULAYE
+
+  <br />
+
+  <span className="text-[#C89B7B]">
+    MAHAMAT
+  </span>
+
+  <br />
+
+  <span className="text-[#C89B7B]">
+    BOKHIT
+  </span>
+</h1>
+
+          {/* =========================
+              PROFESSIONAL AREAS
+          ========================= */}
 
           <p
             className="
-              mt-6
+              mt-7
+              max-w-xl
+              text-xs
               uppercase
-              tracking-[5px]
+              leading-6
+              tracking-[3px]
               text-[#C89B7B]
-              text-sm
+
+              sm:text-sm
+              sm:tracking-[5px]
             "
           >
             Network • Systems • Cybersecurity
           </p>
 
-          {/* Typing */}
+          {/* =========================
+              TYPING TITLE
+          ========================= */}
 
           <div
             className="
-              mt-8
-              text-2xl
+              mt-7
+              min-h-[48px]
+              text-xl
               font-semibold
               text-white
-              h-16
+
+              sm:mt-8
+              sm:min-h-[56px]
+              sm:text-2xl
+
+              md:text-3xl
             "
           >
             <TypeAnimation
@@ -177,15 +251,21 @@ export default function Hero() {
             />
           </div>
 
-          {/* Description */}
+          {/* =========================
+              DESCRIPTION
+          ========================= */}
 
           <p
             className="
-              mt-8
-              text-gray-400
-              text-lg
-              leading-9
+              mt-6
               max-w-2xl
+              text-base
+              leading-8
+              text-gray-400
+
+              sm:mt-8
+              sm:text-lg
+              sm:leading-9
             "
           >
             I design secure, scalable and modern IT
@@ -194,31 +274,48 @@ export default function Hero() {
             Architecture.
           </p>
 
-          {/* Buttons */}
+          {/* =========================
+              BUTTONS
+          ========================= */}
 
           <div
             className="
+              mt-8
               flex
-              flex-wrap
-              gap-5
-              mt-10
+              w-full
+              flex-col
+              gap-4
+
+              sm:mt-10
+              sm:flex-row
+              sm:flex-wrap
+              sm:gap-5
             "
           >
+
+            {/* Download CV */}
+
             <a
               href="/pdf/cv.pdf"
               className="
                 flex
+                w-full
                 items-center
+                justify-center
                 gap-3
-                px-8
-                py-4
                 rounded-2xl
                 bg-[#7B4F35]
-                hover:bg-[#956142]
+                px-7
+                py-4
+                font-medium
                 transition-all
                 duration-500
-                hover:scale-105
+                hover:bg-[#956142]
+                hover:scale-[1.02]
                 hover:shadow-[0_15px_50px_rgba(123,79,53,0.4)]
+
+                sm:w-auto
+                sm:px-8
               "
             >
               <FaDownload />
@@ -226,95 +323,152 @@ export default function Hero() {
               Download CV
             </a>
 
+            {/* View Projects */}
+
             <a
               href="#projects"
               className="
                 flex
+                w-full
                 items-center
+                justify-center
                 gap-3
-                px-8
-                py-4
                 rounded-2xl
                 border
                 border-[#7B4F35]
-                hover:bg-[#7B4F35]/10
+                px-7
+                py-4
+                font-medium
                 transition-all
                 duration-500
-                hover:scale-105
+                hover:bg-[#7B4F35]/10
+                hover:scale-[1.02]
+
+                sm:w-auto
+                sm:px-8
               "
             >
               View Projects
 
               <FaArrowRight />
             </a>
+
           </div>
 
-          {/* Stats */}
+          {/* =========================
+              STATS
+          ========================= */}
 
           <div
             className="
-              flex
-              flex-wrap
-              gap-12
-              mt-16
+              mt-12
+              grid
+              grid-cols-3
+              gap-4
+
+              sm:mt-16
+              sm:flex
+              sm:flex-wrap
+              sm:gap-12
             "
           >
+
+            {/* Projects */}
+
             <div>
               <h3
                 className="
-                  text-4xl
+                  text-2xl
                   font-bold
                   text-white
+
+                  sm:text-4xl
                 "
               >
                 5+
               </h3>
 
-              <p className="text-gray-500">
+              <p
+                className="
+                  mt-1
+                  text-xs
+                  text-gray-500
+
+                  sm:text-base
+                "
+              >
                 Projects
               </p>
             </div>
 
+            {/* Technologies */}
+
             <div>
               <h3
                 className="
-                  text-4xl
+                  text-2xl
                   font-bold
                   text-white
+
+                  sm:text-4xl
                 "
               >
                 20+
               </h3>
 
-              <p className="text-gray-500">
+              <p
+                className="
+                  mt-1
+                  text-xs
+                  text-gray-500
+
+                  sm:text-base
+                "
+              >
                 Technologies
               </p>
             </div>
 
+            {/* ZTNA */}
+
             <div>
               <h3
                 className="
-                  text-4xl
+                  text-2xl
                   font-bold
                   text-white
+
+                  sm:text-4xl
                 "
               >
                 ZTNA
               </h3>
 
-              <p className="text-gray-500">
+              <p
+                className="
+                  mt-1
+                  text-xs
+                  text-gray-500
+
+                  sm:text-base
+                "
+              >
                 Specialist
               </p>
             </div>
+
           </div>
+
         </motion.div>
 
-        {/* RIGHT */}
+        {/* =========================
+            RIGHT / PROFILE IMAGE
+        ========================= */}
 
         <motion.div
           initial={{
             opacity: 0,
-            x: 80,
+            x: 60,
           }}
           animate={{
             opacity: 1,
@@ -325,19 +479,31 @@ export default function Hero() {
           }}
           className="
             flex
+            w-full
             justify-center
+            lg:justify-end
           "
         >
-          <div className="relative animate-floating">
+
+          <div
+            className="
+              relative
+              animate-floating
+            "
+          >
+
             {/* Glow */}
 
             <div
               className="
+                pointer-events-none
                 absolute
-                -inset-10
+                -inset-8
                 rounded-full
                 bg-[#7B4F35]/20
                 blur-3xl
+
+                sm:-inset-10
               "
             />
 
@@ -345,6 +511,7 @@ export default function Hero() {
 
             <div
               className="
+                pointer-events-none
                 absolute
                 inset-0
                 rounded-full
@@ -359,34 +526,49 @@ export default function Hero() {
             <div
               className="
                 relative
-                w-[380px]
-                h-[380px]
-                lg:w-[430px]
-                lg:h-[430px]
-                rounded-full
+                h-[280px]
+                w-[280px]
                 overflow-hidden
+                rounded-full
                 border-2
                 border-[#7B4F35]
                 shadow-[0_30px_120px_rgba(123,79,53,0.35)]
+
+                sm:h-[340px]
+                sm:w-[340px]
+
+                md:h-[380px]
+                md:w-[380px]
+
+                lg:h-[430px]
+                lg:w-[430px]
               "
             >
               <Image
-  src="/images/profile.jpeg"
-  alt="Abdoulaye Mahamat Bokhit"
-  fill
-  priority
-  className="
-    object-cover
-    object-[center_35%]
-    transition-all
-    duration-700
-    hover:scale-105
-  "
-/>
-              
+                src="/images/profile.jpeg"
+                alt="Abdoulaye Mahamat Bokhit"
+                fill
+                priority
+                sizes="
+                  (max-width: 640px) 280px,
+                  (max-width: 768px) 340px,
+                  (max-width: 1024px) 380px,
+                  430px
+                "
+                className="
+                  object-cover
+                  object-[center_35%]
+                  transition-all
+                  duration-700
+                  hover:scale-105
+                "
+              />
             </div>
+
           </div>
+
         </motion.div>
+
       </div>
     </section>
   );

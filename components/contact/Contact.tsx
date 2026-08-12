@@ -15,31 +15,39 @@ export default function Contact() {
       icon: <FaEnvelope />,
       title: "Email",
       value: "abdoulayemahamatbakhit@gmail.com",
-      link: "mailto:abdoulaye@example.com",
+      link: "mailto:abdoulayemahamatbakhit@gmail.com",
+      external: false,
     },
     {
       icon: <FaWhatsapp />,
       title: "WhatsApp",
       value: "+235 66 76 51 79",
       link: "https://wa.me/23566765179",
+      external: true,
     },
     {
       icon: <FaLinkedin />,
       title: "LinkedIn",
-      value: "linkedin.com/in/abdoulaye",
-      link: "https://www.linkedin.com/in/abdoulaye-mahamat-bokhit-3322792a0?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      value: "linkedin.com/in/abdoulaye-mahamat-bokhit",
+      link:
+        "https://www.linkedin.com/in/abdoulaye-mahamat-bokhit-3322792a0",
+      external: true,
     },
     {
       icon: <FaGithub />,
       title: "GitHub",
-      value: "github.com/abdoulaye",
-      link: "https://github.com/abdoulaye",
+      value: "github.com/abdoulayemahamatbokhit-maker",
+      link:
+        "https://github.com/abdoulayemahamatbokhit-maker",
+      external: true,
     },
     {
       icon: <FaMapMarkerAlt />,
       title: "Location",
       value: "N'Djamena, Chad",
-      link: "https://maps.google.com/?q=N'Djamena,Chad",
+      link:
+        "https://www.google.com/maps/search/?api=1&query=N'Djamena,Chad",
+      external: true,
     },
   ];
 
@@ -49,57 +57,93 @@ export default function Contact() {
       className="
         relative
         overflow-hidden
-        py-32
         bg-black
+        py-20
         text-white
+
+        sm:py-24
+        lg:py-32
       "
     >
-      {/* Grid */}
+      {/* GRID BACKGROUND */}
 
       <div
         className="
           absolute
           inset-0
           opacity-[0.03]
-          bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),
-          linear-gradient(to_bottom,#ffffff_1px,transparent_1px)]
+          bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)]
           bg-[size:60px_60px]
         "
       />
 
-      {/* Glow */}
+      {/* GLOW */}
 
       <div
         className="
+          pointer-events-none
           absolute
-          top-1/2
           left-1/2
+          top-1/2
+          h-[500px]
+          w-[500px]
           -translate-x-1/2
           -translate-y-1/2
-          w-[900px]
-          h-[900px]
           rounded-full
           bg-[#7B4F35]/20
-          blur-[180px]
+          blur-[150px]
+
+          sm:h-[700px]
+          sm:w-[700px]
+
+          lg:h-[900px]
+          lg:w-[900px]
+          lg:blur-[180px]
         "
       />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6">
+      {/* CONTENT */}
 
-        {/* Heading */}
+      <div
+        className="
+          relative
+          z-10
+          mx-auto
+          max-w-7xl
+          px-4
+
+          sm:px-6
+          lg:px-8
+        "
+      >
+        {/* HEADING */}
 
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
+          initial={{
+            opacity: 0,
+            y: 40,
+          }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+          }}
+          transition={{
+            duration: 0.8,
+          }}
+          viewport={{
+            once: true,
+          }}
           className="text-center"
         >
           <p
             className="
+              text-xs
               uppercase
-              tracking-[6px]
+              tracking-[4px]
               text-[#C89B7B]
+
+              sm:text-sm
+              sm:tracking-[6px]
             "
           >
             CONTACT
@@ -107,9 +151,15 @@ export default function Contact() {
 
           <h2
             className="
-              text-5xl
+              mt-5
+              text-3xl
               font-bold
-              mt-6
+              leading-tight
+
+              sm:mt-6
+              sm:text-4xl
+
+              lg:text-5xl
             "
           >
             Let's Work Together
@@ -117,12 +167,18 @@ export default function Contact() {
 
           <p
             className="
-              mt-8
-              text-gray-400
-              max-w-3xl
               mx-auto
-              text-lg
-              leading-8
+              mt-6
+              max-w-3xl
+              text-sm
+              leading-7
+              text-gray-400
+
+              sm:mt-8
+              sm:text-base
+              sm:leading-8
+
+              lg:text-lg
             "
           >
             Feel free to contact me for networking,
@@ -131,23 +187,32 @@ export default function Contact() {
           </p>
         </motion.div>
 
-        {/* Contact Cards */}
+        {/* CONTACT CARDS */}
 
         <div
           className="
+            mt-12
             grid
-            md:grid-cols-2
+            gap-5
+
+            sm:mt-16
+            sm:grid-cols-2
+            sm:gap-6
+
             xl:grid-cols-3
-            gap-8
-            mt-20
+            xl:gap-8
           "
         >
           {contacts.map((item, index) => (
             <motion.a
-              key={index}
+              key={item.title}
               href={item.link}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={item.external ? "_blank" : undefined}
+              rel={
+                item.external
+                  ? "noopener noreferrer"
+                  : undefined
+              }
               initial={{
                 opacity: 0,
                 y: 50,
@@ -160,48 +225,68 @@ export default function Contact() {
                 delay: index * 0.1,
                 duration: 0.6,
               }}
-              viewport={{ once: true }}
+              viewport={{
+                once: true,
+              }}
               className="
                 group
-                p-8
                 rounded-3xl
-                bg-[#111]
                 border
                 border-[#222]
+                bg-[#111]
+                p-6
                 transition-all
                 duration-500
-                hover:-translate-y-3
+
+                hover:-translate-y-2
                 hover:border-[#7B4F35]
                 hover:shadow-[0_20px_60px_rgba(123,79,53,0.25)]
+
+                sm:p-8
               "
             >
+              {/* ICON */}
+
               <div
                 className="
+                  mb-5
                   text-4xl
                   text-[#C89B7B]
-                  mb-6
                   transition-all
                   duration-500
                   group-hover:scale-110
+
+                  sm:mb-6
+                  sm:text-5xl
                 "
               >
                 {item.icon}
               </div>
 
+              {/* TITLE */}
+
               <h3
                 className="
-                  text-xl
+                  text-lg
                   font-semibold
+
+                  sm:text-xl
                 "
               >
                 {item.title}
               </h3>
 
+              {/* VALUE */}
+
               <p
                 className="
                   mt-3
+                  break-words
+                  text-sm
+                  leading-7
                   text-gray-400
-                  break-all
+
+                  sm:text-base
                 "
               >
                 {item.value}
@@ -210,7 +295,7 @@ export default function Contact() {
           ))}
         </div>
 
-        {/* Contact Button */}
+        {/* EMAIL BUTTON */}
 
         <motion.div
           initial={{
@@ -225,31 +310,45 @@ export default function Contact() {
             duration: 0.8,
             delay: 0.3,
           }}
-          viewport={{ once: true }}
+          viewport={{
+            once: true,
+          }}
           className="
+            mt-12
             flex
             justify-center
-            mt-20
+
+            sm:mt-16
+            lg:mt-20
           "
         >
           <a
             href="mailto:abdoulayemahamatbakhit@gmail.com"
             className="
-              px-10
-              py-5
+              flex
+              w-full
+              items-center
+              justify-center
               rounded-2xl
               bg-[#7B4F35]
-              hover:bg-[#956142]
+              px-8
+              py-4
+              font-semibold
               transition-all
               duration-500
-              hover:scale-105
+
+              hover:bg-[#956142]
               hover:shadow-[0_20px_60px_rgba(123,79,53,0.35)]
+
+              sm:w-auto
+              sm:px-10
+              sm:py-5
+              sm:hover:scale-105
             "
           >
             Send Email
           </a>
         </motion.div>
-
       </div>
     </section>
   );

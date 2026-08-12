@@ -13,34 +13,29 @@ export default function Navbar() {
       setScrolled(window.scrollY > 30);
     };
 
-    window.addEventListener(
-      "scroll",
-      handleScroll
-    );
+    window.addEventListener("scroll", handleScroll);
 
-    return () =>
-      window.removeEventListener(
-        "scroll",
-        handleScroll
-      );
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
   }, []);
 
   const links = [
     {
       name: "Home",
-      href: "#home",
+      href: "/#home",
     },
     {
-  name: "About",
-  href: "/about",
-},
+      name: "About",
+      href: "/about",
+    },
     {
       name: "Projects",
-      href: "#projects",
+      href: "/#projects",
     },
     {
       name: "Contact",
-      href: "#contact",
+      href: "/#contact",
     },
   ];
 
@@ -50,18 +45,18 @@ export default function Navbar() {
         fixed
         top-0
         left-0
-        w-full
         z-50
+        w-full
         transition-all
         duration-500
 
         ${
           scrolled
             ? `
-              bg-black/70
-              backdrop-blur-xl
               border-b
               border-white/10
+              bg-black/70
+              backdrop-blur-xl
             `
             : `
               bg-transparent
@@ -71,36 +66,45 @@ export default function Navbar() {
     >
       <div
         className="
-          max-w-7xl
           mx-auto
-          px-6
-          h-20
           flex
+          h-20
+          max-w-7xl
           items-center
           justify-between
+          px-4
+
+          sm:px-6
         "
       >
         {/* LOGO */}
 
         <Link
-          href="#home"
+          href="/#home"
+          onClick={() => setOpen(false)}
           className="
-            text-3xl
+            text-2xl
             font-black
             text-[#C89B7B]
+            transition-all
+            duration-300
+            hover:scale-105
+
+            sm:text-3xl
           "
         >
           AMB
         </Link>
 
-        {/* DESKTOP */}
+        {/* DESKTOP MENU */}
 
         <div
           className="
             hidden
-            md:flex
             items-center
             gap-10
+
+            md:flex
           "
         >
           {links.map((link) => (
@@ -110,13 +114,13 @@ export default function Navbar() {
               className="
                 relative
                 text-gray-300
-                hover:text-[#C89B7B]
                 transition-all
                 duration-300
+                hover:text-[#C89B7B]
 
                 after:absolute
-                after:left-0
                 after:-bottom-2
+                after:left-0
                 after:h-[2px]
                 after:w-0
                 after:bg-[#C89B7B]
@@ -134,20 +138,31 @@ export default function Navbar() {
         {/* MOBILE BUTTON */}
 
         <button
-          onClick={() =>
-            setOpen(!open)
+          type="button"
+          aria-label={
+            open
+              ? "Fermer le menu"
+              : "Ouvrir le menu"
           }
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
           className="
-            md:hidden
-            text-4xl
+            flex
+            h-12
+            w-12
+            items-center
+            justify-center
+            rounded-xl
+            text-3xl
             text-[#C89B7B]
+            transition-all
+            duration-300
+            hover:bg-[#7B4F35]/10
+
+            md:hidden
           "
         >
-          {open ? (
-            <HiX />
-          ) : (
-            <HiMenu />
-          )}
+          {open ? <HiX /> : <HiMenu />}
         </button>
       </div>
 
@@ -155,42 +170,41 @@ export default function Navbar() {
 
       <div
         className={`
-          md:hidden
           overflow-hidden
           transition-all
           duration-500
 
-          ${
-            open
-              ? "max-h-96"
-              : "max-h-0"
-          }
+          md:hidden
+
+          ${open ? "max-h-96" : "max-h-0"}
         `}
       >
         <div
           className="
-            bg-black/90
-            backdrop-blur-xl
-            border-t
-            border-white/5
             flex
             flex-col
-            py-6
+            border-t
+            border-white/5
+            bg-black/95
+            py-4
+            backdrop-blur-xl
           "
         >
           {links.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              onClick={() =>
-                setOpen(false)
-              }
+              onClick={() => setOpen(false)}
               className="
-                px-8
+                px-6
                 py-4
                 text-gray-300
+                transition-all
+                duration-300
+                hover:bg-[#7B4F35]/10
                 hover:text-[#C89B7B]
-                transition
+
+                sm:px-8
               "
             >
               {link.name}

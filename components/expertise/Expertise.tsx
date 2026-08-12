@@ -77,75 +77,111 @@ export default function Expertise() {
         relative
         overflow-hidden
         bg-[#0B0B0B]
+        px-0
+        pb-20
+        pt-24
         text-white
-        pt-36
-        pb-28
+
+        sm:pb-24
+        sm:pt-28
+
+        lg:pb-28
+        lg:pt-36
       "
     >
       {/* Grid Background */}
 
       <div
         className="
+          pointer-events-none
           absolute
           inset-0
           opacity-[0.03]
-          bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),
-          linear-gradient(to_bottom,#ffffff_1px,transparent_1px)]
+          bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)]
           bg-[size:60px_60px]
         "
       />
 
-      {/* Glow */}
+      {/* Main Glow */}
 
       <div
         className="
+          pointer-events-none
           absolute
-          top-0
           left-1/2
+          top-0
+          h-[600px]
+          w-[600px]
           -translate-x-1/2
-          animate-float-glow
-          w-[1200px]
-          h-[1200px]
           rounded-full
-          bg-[#7B4F35]/20
-          blur-[180px]
+          bg-[#7B4F35]/15
+          blur-[140px]
+
+          sm:h-[800px]
+          sm:w-[800px]
+
+          lg:h-[1200px]
+          lg:w-[1200px]
+          lg:blur-[180px]
         "
       />
 
+      {/* Secondary Glow */}
+
       <div
         className="
+          pointer-events-none
           absolute
           bottom-0
           right-0
-          w-[500px]
+          hidden
           h-[500px]
+          w-[500px]
           rounded-full
           bg-[#C89B7B]/5
           blur-[150px]
+
+          md:block
         "
       />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6">
+      <div
+        className="
+          relative
+          z-10
+          mx-auto
+          max-w-7xl
+          px-4
 
+          sm:px-6
+          lg:px-8
+        "
+      >
         {/* Badge */}
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
           className="
-            w-fit
             mx-auto
-            mb-6
-            px-5
-            py-2
+            mb-5
+            w-fit
             rounded-full
             border
             border-[#7B4F35]
             bg-[#7B4F35]/10
+            px-4
+            py-2
+            text-center
+            text-xs
+            tracking-[3px]
             text-[#C89B7B]
-            text-sm
-            tracking-widest
+
+            sm:px-5
+            sm:text-sm
+            sm:tracking-widest
           "
         >
           PROFESSIONAL SKILLS
@@ -159,32 +195,42 @@ export default function Expertise() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
           className="
-            text-4xl
-            md:text-6xl
-            font-bold
             text-center
+            text-4xl
+            font-bold
+            leading-tight
             bg-gradient-to-r
             from-white
             to-[#C89B7B]
             bg-clip-text
             text-transparent
+
+            sm:text-5xl
+
+            md:text-6xl
           "
         >
           My Expertise
         </motion.h2>
 
+        {/* Description */}
+
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          transition={{ delay: 0.3 }}
+          transition={{ delay: 0.3, duration: 0.6 }}
           viewport={{ once: true }}
           className="
-            text-gray-400
-            text-center
+            mx-auto
             mt-5
             max-w-3xl
-            mx-auto
-            text-lg
+            text-center
+            text-base
+            leading-7
+            text-gray-400
+
+            sm:text-lg
+            sm:leading-8
           "
         >
           Technologies and domains I use to design,
@@ -195,12 +241,18 @@ export default function Expertise() {
 
         <div
           className="
+            mt-14
             grid
+            grid-cols-1
+            gap-6
+
+            sm:mt-16
+            sm:gap-8
+
             md:grid-cols-2
+
+            lg:mt-20
             lg:grid-cols-3
-            gap-8
-            mt-20
-            place-items-center
           "
         >
           {expertise.map((item, index) => (
@@ -208,7 +260,7 @@ export default function Expertise() {
               key={item.title}
               initial={{
                 opacity: 0,
-                y: 60,
+                y: 50,
               }}
               whileInView={{
                 opacity: 1,
@@ -216,45 +268,46 @@ export default function Expertise() {
               }}
               transition={{
                 duration: 0.6,
-                delay: index * 0.15,
+                delay: index * 0.1,
               }}
               viewport={{ once: true }}
               className="
                 group
                 relative
-                overflow-hidden
                 w-full
-                max-w-[420px]
-                h-full
+                overflow-hidden
+                rounded-3xl
+                border
+                border-[#222]
                 bg-gradient-to-br
                 from-[#111111]
                 to-[#1A1A1A]
-                rounded-3xl
-                p-8
-                border
-                border-[#222]
+                p-6
                 transition-all
                 duration-500
-                hover:-translate-y-5
-                hover:scale-[1.03]
-                hover:rotate-[1deg]
-                hover:border-[#7B4F35]
-                hover:shadow-[0_30px_90px_rgba(123,79,53,0.45)]
+
+                sm:p-8
+
+                lg:hover:-translate-y-5
+                lg:hover:scale-[1.03]
+                lg:hover:rotate-[1deg]
+                lg:hover:border-[#7B4F35]
+                lg:hover:shadow-[0_30px_90px_rgba(123,79,53,0.45)]
               "
             >
               {/* Hover Glow */}
 
               <div
                 className="
+                  pointer-events-none
                   absolute
                   inset-0
+                  bg-[radial-gradient(circle_at_top_right,rgba(123,79,53,0.15),transparent_60%)]
                   opacity-0
-                  group-hover:opacity-100
                   transition
                   duration-700
-                  bg-[radial-gradient(circle_at_top_right,
-                  rgba(123,79,53,0.15),
-                  transparent_60%)]
+
+                  lg:group-hover:opacity-100
                 "
               />
 
@@ -263,48 +316,86 @@ export default function Expertise() {
               <div
                 className="
                   absolute
-                  top-0
                   left-0
+                  top-0
                   h-1
-                  w-0
+                  w-full
                   bg-[#7B4F35]
-                  group-hover:w-full
-                  transition-all
-                  duration-500
+
+                  lg:w-0
+                  lg:transition-all
+                  lg:duration-500
+                  lg:group-hover:w-full
                 "
               />
 
               <div className="relative z-10">
+                {/* Header */}
 
-                <div className="flex items-center gap-5 mb-8">
+                <div
+                  className="
+                    mb-7
+                    flex
+                    items-center
+                    gap-4
+
+                    sm:gap-5
+                  "
+                >
+                  {/* Icon */}
 
                   <div
                     className="
-                      text-5xl
+                      shrink-0
+                      text-4xl
                       text-[#C89B7B]
                       transition-all
                       duration-500
-                      group-hover:scale-125
-                      group-hover:rotate-12
-                      group-hover:text-white
+
+                      sm:text-5xl
+
+                      lg:group-hover:scale-125
+                      lg:group-hover:rotate-12
+                      lg:group-hover:text-white
                     "
                   >
                     {item.icon}
                   </div>
 
-                  <div>
-                    <h3 className="text-2xl font-bold">
+                  {/* Title + Level */}
+
+                  <div className="min-w-0">
+                    <h3
+                      className="
+                        text-xl
+                        font-bold
+                        leading-tight
+                        text-white
+
+                        sm:text-2xl
+                      "
+                    >
                       {item.title}
                     </h3>
 
-                    <div className="flex gap-1 mt-2 text-[#C89B7B] text-sm">
+                    <div
+                      className="
+                        mt-2
+                        text-xs
+                        tracking-wider
+                        text-[#C89B7B]
+
+                        sm:text-sm
+                      "
+                    >
                       {item.level}
                     </div>
                   </div>
-
                 </div>
 
-                <ul className="space-y-4">
+                {/* Skills */}
+
+                <ul className="space-y-3 sm:space-y-4">
                   {item.skills.map((skill) => (
                     <li
                       key={skill}
@@ -312,28 +403,34 @@ export default function Expertise() {
                         flex
                         items-center
                         gap-3
+                        text-sm
                         text-gray-300
                         transition-all
                         duration-300
-                        hover:translate-x-2
-                        group-hover:text-gray-100
+
+                        sm:text-base
+
+                        lg:hover:translate-x-2
+                        lg:group-hover:text-gray-100
                       "
                     >
-                      <span className="text-[#C89B7B]">
+                      <span
+                        className="
+                          shrink-0
+                          text-[#C89B7B]
+                        "
+                      >
                         ▸
                       </span>
 
-                      {skill}
+                      <span>{skill}</span>
                     </li>
                   ))}
                 </ul>
-
               </div>
-
             </motion.div>
           ))}
         </div>
-
       </div>
     </section>
   );

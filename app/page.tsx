@@ -6,16 +6,25 @@ import Projects from "@/components/projects/Projects";
 import Labs from "@/components/labs/Labs";
 import Contact from "@/components/contact/Contact";
 import Footer from "@/components/layout/Footer";
+
 export default function Home() {
   return (
     <>
       <Navbar />
+
       <Hero />
+
+      <About />
+
       <Expertise />
+
       <Projects />
-       <Labs />
-       <Contact />
-       <Footer />
+
+      <Labs />
+
+      <Contact />
+
+      <Footer />
     </>
   );
 }

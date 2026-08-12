@@ -17,19 +17,27 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "Abdoulaye Mahamat Bokhit | Portfolio",
+
   description:
     "Network, Systems and Cybersecurity Engineer specialized in Zero Trust Architecture, Networking, Virtualization and Secure IT Infrastructures.",
+
   keywords: [
     "Network Engineer",
-    "Cybersecurity",
+    "Systems Engineer",
+    "Cybersecurity Engineer",
+    "Network Security",
     "ZTNA",
     "Zero Trust",
     "Keycloak",
     "Pomerium",
     "Cloudflare",
+    "Prometheus",
+    "Grafana",
+    "Virtualization",
     "Portfolio",
     "Abdoulaye Mahamat Bokhit",
   ],
+
   authors: [
     {
       name: "Abdoulaye Mahamat Bokhit",
@@ -37,10 +45,11 @@ export const metadata: Metadata = {
   ],
 
   openGraph: {
-    title:
-      "Abdoulaye Mahamat Bokhit | Portfolio",
+    title: "Abdoulaye Mahamat Bokhit | Portfolio",
+
     description:
       "Network • Systems • Cybersecurity Engineer",
+
     type: "website",
   },
 };
@@ -51,7 +60,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="fr">
       <body
         className={`
           ${poppins.className}

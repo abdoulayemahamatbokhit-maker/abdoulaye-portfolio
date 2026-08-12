@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { labs } from "@/data/labs";
@@ -18,79 +19,435 @@ export default async function LabDetailsPage({ params }: Props) {
   }
 
   return (
-    <main className="min-h-screen bg-[#0d1117] text-white">
-      <div className="container mx-auto max-w-5xl px-6 py-16">
-        {/* Bouton Retour */}
+    <main className="min-h-screen overflow-hidden bg-[#0B0B0B] text-white">
+
+      {/* =========================
+          BACKGROUND
+      ========================= */}
+
+      <div
+        className="
+          pointer-events-none
+          fixed
+          inset-0
+          opacity-[0.03]
+          bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)]
+          bg-[size:60px_60px]
+        "
+      />
+
+      {/* =========================
+          CONTENT
+      ========================= */}
+
+      <div
+        className="
+          relative
+          z-10
+          mx-auto
+          max-w-6xl
+          px-4
+          py-10
+
+          sm:px-6
+          sm:py-16
+
+          lg:px-8
+          lg:py-20
+        "
+      >
+
+        {/* =========================
+            BACK BUTTON
+        ========================= */}
+
         <Link
           href="/#labs"
-          className="inline-flex items-center gap-2 mb-10 rounded-lg border border-orange-500 px-4 py-2 text-orange-400 transition duration-300 hover:bg-orange-500 hover:text-white"
+          className="
+            inline-flex
+            items-center
+            gap-2
+            rounded-xl
+            border
+            border-[#7B4F35]
+            px-4
+            py-3
+            text-sm
+            font-medium
+            text-[#C89B7B]
+            transition-all
+            duration-300
+            hover:bg-[#7B4F35]
+            hover:text-white
+
+            sm:px-5
+          "
         >
           ← Retour aux laboratoires
         </Link>
 
-        {/* Titre */}
-        <h1 className="text-4xl font-bold text-white mb-6">
-          {lab.title}
-        </h1>
+        {/* =========================
+            HERO
+        ========================= */}
 
-        {/* Description */}
-        <p className="text-lg text-gray-300 mb-10 leading-8">
-          {lab.description}
-        </p>
+        <section
+          className="
+            mt-10
+            grid
+            items-center
+            gap-10
 
-        {/* Présentation */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-semibold text-white mb-4">
+            lg:grid-cols-2
+            lg:gap-16
+          "
+        >
+
+          {/* TEXT */}
+
+          <div>
+
+            <span
+              className="
+                inline-block
+                rounded-full
+                bg-[#7B4F35]/20
+                px-4
+                py-2
+                text-xs
+                uppercase
+                tracking-[2px]
+                text-[#C89B7B]
+
+                sm:text-sm
+              "
+            >
+              Laboratory Project
+            </span>
+
+            <h1
+              className="
+                mt-6
+                text-4xl
+                font-bold
+                leading-tight
+
+                sm:text-5xl
+
+                lg:text-6xl
+              "
+            >
+              {lab.title}
+            </h1>
+
+            <p
+              className="
+                mt-6
+                text-base
+                leading-8
+                text-gray-400
+
+                sm:text-lg
+              "
+            >
+              {lab.description}
+            </p>
+
+          </div>
+
+          {/* IMAGE */}
+
+          <div
+            className="
+              relative
+              overflow-hidden
+              rounded-3xl
+              border
+              border-[#7B4F35]
+              bg-[#111111]
+              shadow-[0_25px_80px_rgba(123,79,53,0.20)]
+            "
+          >
+            <div className="relative aspect-video w-full">
+              <Image
+                src={lab.image}
+                alt={lab.title}
+                fill
+                priority
+                sizes="
+                  (max-width: 1024px) 100vw,
+                  50vw
+                "
+                className="
+                  object-contain
+                  p-2
+                  transition-transform
+                  duration-700
+                  hover:scale-105
+                "
+              />
+            </div>
+          </div>
+
+        </section>
+
+        {/* =========================
+            OVERVIEW
+        ========================= */}
+
+        <section
+          className="
+            mt-16
+            rounded-3xl
+            border
+            border-[#2B2B2B]
+            bg-[#111111]
+            p-6
+
+            sm:mt-20
+            sm:p-8
+
+            lg:p-10
+          "
+        >
+
+          <h2
+            className="
+              text-2xl
+              font-bold
+              text-white
+
+              sm:text-3xl
+            "
+          >
             Présentation
           </h2>
 
-          <p className="text-gray-300 leading-8">
+          <p
+            className="
+              mt-6
+              text-sm
+              leading-8
+              text-gray-400
+
+              sm:text-base
+              sm:leading-9
+            "
+          >
             {lab.overview}
           </p>
+
         </section>
 
-        {/* Technologies */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-semibold text-white mb-4">
+        {/* =========================
+            TECHNOLOGIES
+        ========================= */}
+
+        <section className="mt-12">
+
+          <h2
+            className="
+              text-2xl
+              font-bold
+              text-white
+
+              sm:text-3xl
+            "
+          >
             Technologies utilisées
           </h2>
 
-          <div className="flex flex-wrap gap-3">
+          <div
+            className="
+              mt-6
+              flex
+              flex-wrap
+              gap-3
+            "
+          >
             {lab.technologies.map((tech) => (
               <span
                 key={tech}
-                className="rounded-full bg-orange-500 px-4 py-2 text-sm font-medium text-white transition duration-300 hover:bg-orange-600"
+                className="
+                  rounded-full
+                  border
+                  border-[#7B4F35]
+                  bg-[#7B4F35]/10
+                  px-4
+                  py-2
+                  text-sm
+                  font-medium
+                  text-[#C89B7B]
+                  transition-all
+                  duration-300
+                  hover:bg-[#7B4F35]
+                  hover:text-white
+                "
               >
                 {tech}
               </span>
             ))}
           </div>
+
         </section>
 
-        {/* Fonctionnalités */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-semibold text-white mb-4">
+        {/* =========================
+            FEATURES
+        ========================= */}
+
+        <section className="mt-14">
+
+          <h2
+            className="
+              text-2xl
+              font-bold
+              text-white
+
+              sm:text-3xl
+            "
+          >
             Fonctionnalités
           </h2>
 
-          <ul className="list-disc space-y-3 pl-6 text-gray-300">
+          <div
+            className="
+              mt-6
+              grid
+              gap-4
+
+              sm:grid-cols-2
+
+              lg:grid-cols-3
+            "
+          >
             {lab.features.map((feature) => (
-              <li key={feature}>{feature}</li>
+              <div
+                key={feature}
+                className="
+                  rounded-2xl
+                  border
+                  border-[#2B2B2B]
+                  bg-[#111111]
+                  p-5
+                  text-sm
+                  leading-7
+                  text-gray-300
+                  transition-all
+                  duration-300
+                  hover:border-[#7B4F35]
+                "
+              >
+                <span className="mr-2 text-[#C89B7B]">
+                  ✓
+                </span>
+
+                {feature}
+              </div>
             ))}
-          </ul>
+          </div>
+
         </section>
 
-        {/* Bouton Télécharger */}
-        <div className="mt-12">
-          <a
-            href={lab.pdf}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center rounded-lg bg-orange-500 px-6 py-3 font-semibold text-white transition duration-300 hover:bg-orange-600"
+        {/* =========================
+            PDF
+        ========================= */}
+
+        <section className="mt-14">
+
+          <div
+            className="
+              rounded-3xl
+              border
+              border-[#7B4F35]
+              bg-[#111111]
+              p-6
+
+              sm:p-8
+            "
           >
-            📄 Télécharger le rapport PDF
-          </a>
+
+            <h2
+              className="
+                text-2xl
+                font-bold
+
+                sm:text-3xl
+              "
+            >
+              Documentation
+            </h2>
+
+            <p
+              className="
+                mt-4
+                text-sm
+                leading-7
+                text-gray-400
+
+                sm:text-base
+              "
+            >
+              Consultez le rapport complet de ce laboratoire
+              pour découvrir la configuration et les résultats
+              du projet.
+            </p>
+
+            <div className="mt-6">
+
+              <a
+                href={lab.pdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="
+                  inline-flex
+                  w-full
+                  items-center
+                  justify-center
+                  gap-3
+                  rounded-xl
+                  bg-[#7B4F35]
+                  px-6
+                  py-4
+                  font-semibold
+                  text-white
+                  transition-all
+                  duration-300
+                  hover:bg-[#946246]
+
+                  sm:w-auto
+                "
+              >
+                📄 Télécharger le rapport PDF
+              </a>
+
+            </div>
+
+          </div>
+
+        </section>
+
+        {/* =========================
+            BACK
+        ========================= */}
+
+        <div className="mt-12 text-center">
+
+          <Link
+            href="/#labs"
+            className="
+              inline-flex
+              items-center
+              gap-2
+              font-semibold
+              text-[#C89B7B]
+              transition
+              hover:text-white
+            "
+          >
+            ← Retour aux laboratoires
+          </Link>
+
         </div>
+
       </div>
     </main>
   );

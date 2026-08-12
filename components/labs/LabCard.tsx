@@ -14,82 +14,130 @@ interface LabCardProps {
 export default function LabCard({ lab }: LabCardProps) {
   return (
     <motion.article
+      transition={{
+        duration: 0.3,
+      }}
       whileHover={{
         y: -10,
         scale: 1.02,
       }}
-      transition={{
-        duration: 0.3,
-      }}
       className="
         group
         flex
-        h-[650px]
+        min-h-[600px]
+        h-auto
         flex-col
+        overflow-hidden
         rounded-3xl
         border
         border-[#2B2B2B]
         bg-[#111111]
-        p-8
+        p-5
         transition-all
         duration-500
-        hover:border-[#7B4F35]
-        hover:shadow-[0_25px_70px_rgba(123,79,53,0.35)]
+
+        sm:min-h-[650px]
+        sm:p-8
+
+        lg:min-h-0
+        lg:h-[650px]
+        lg:hover:border-[#7B4F35]
+        lg:hover:shadow-[0_25px_70px_rgba(123,79,53,0.35)]
       "
     >
-      {/* IMAGE */}
+      {/* =========================
+          IMAGE
+      ========================= */}
 
-      <div className="flex justify-center">
+      <div className="flex shrink-0 justify-center">
         <div
           className="
             relative
-            h-40
-            w-40
+            h-32
+            w-32
             overflow-hidden
             rounded-2xl
-            transition-all
+            bg-[#0B0B0B]
+            transition-transform
             duration-500
-            group-hover:scale-105
+
+            sm:h-40
+            sm:w-40
+
+            lg:group-hover:scale-105
           "
         >
           <Image
             src={lab.image}
             alt={lab.title}
             fill
-            priority
-            className="object-contain"
+            sizes="
+              (max-width: 640px) 128px,
+              160px
+            "
+            className="
+              object-contain
+              transition-transform
+              duration-500
+
+              lg:group-hover:scale-105
+            "
           />
         </div>
       </div>
 
-      {/* TITLE */}
+      {/* =========================
+          TITLE
+      ========================= */}
 
-      <div className="mt-8 h-[80px]">
-        <h3 className="text-center text-3xl font-bold leading-tight text-white">
+      <div className="mt-6 sm:mt-8">
+        <h3
+          className="
+            text-center
+            text-2xl
+            font-bold
+            leading-tight
+            text-white
+
+            sm:text-3xl
+          "
+        >
           {lab.title}
         </h3>
       </div>
 
-      {/* DESCRIPTION */}
+      {/* =========================
+          DESCRIPTION
+      ========================= */}
 
-      <div className="mt-5 h-[140px]">
-        <p className="text-center leading-8 text-gray-400">
+      <div className="mt-5">
+        <p
+          className="
+            text-center
+            text-sm
+            leading-7
+            text-gray-400
+
+            sm:text-base
+            sm:leading-8
+          "
+        >
           {lab.description}
         </p>
       </div>
 
-      {/* TECHNOLOGIES */}
+      {/* =========================
+          TECHNOLOGIES
+      ========================= */}
 
       <div
         className="
           mt-6
           flex
-          h-[100px]
           flex-wrap
           content-start
           justify-center
           gap-2
-          overflow-hidden
         "
       >
         {lab.technologies.map((tech) => (
@@ -101,10 +149,13 @@ export default function LabCard({ lab }: LabCardProps) {
               border-[#7B4F35]
               bg-[#7B4F35]/10
               px-3
-              py-1
+              py-1.5
               text-xs
               font-medium
               text-[#C89B7B]
+
+              sm:px-3
+              sm:py-1
             "
           >
             {tech}
@@ -112,15 +163,30 @@ export default function LabCard({ lab }: LabCardProps) {
         ))}
       </div>
 
-      {/* BUTTONS */}
+      {/* =========================
+          BUTTONS
+      ========================= */}
 
-      <div className="mt-auto flex gap-4">
+      <div
+        className="
+          mt-auto
+          flex
+          flex-col
+          gap-3
+          pt-8
+
+          sm:flex-row
+          sm:gap-4
+        "
+      >
+        {/* DETAILS */}
+
         <Link
           href={`/labs/${lab.slug}`}
           className="
             flex
-            h-14
-            flex-1
+            h-12
+            w-full
             items-center
             justify-center
             gap-2
@@ -131,12 +197,17 @@ export default function LabCard({ lab }: LabCardProps) {
             text-white
             transition-all
             duration-300
-            hover:bg-[#7B4F35]/15
+
+            lg:h-14
+            lg:flex-1
+            lg:hover:bg-[#7B4F35]/15
           "
         >
           <FaExternalLinkAlt />
           Details
         </Link>
+
+        {/* PDF */}
 
         <a
           href={lab.pdf}
@@ -144,8 +215,8 @@ export default function LabCard({ lab }: LabCardProps) {
           rel="noopener noreferrer"
           className="
             flex
-            h-14
-            flex-1
+            h-12
+            w-full
             items-center
             justify-center
             gap-2
@@ -155,7 +226,10 @@ export default function LabCard({ lab }: LabCardProps) {
             text-white
             transition-all
             duration-300
-            hover:bg-[#946246]
+
+            lg:h-14
+            lg:flex-1
+            lg:hover:bg-[#946246]
           "
         >
           <FaFilePdf />
