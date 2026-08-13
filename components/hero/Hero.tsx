@@ -138,7 +138,7 @@ export default function Hero() {
               sm:text-sm
             "
           >
-            AVAILABLE FOR OPPORTUNITIES
+            DISPONIBLE POUR DE NOUVELLES OPPORTUNITÉS
           </div>
 
           {/* =========================
@@ -156,7 +156,7 @@ export default function Hero() {
               sm:text-xl
             "
           >
-            Hello, I'm
+            Bonjour, je suis
           </p>
 
           {/* =========================
@@ -164,37 +164,37 @@ export default function Hero() {
           ========================= */}
 
           <h1
-  className="
-    text-[2.8rem]
-    font-black
-    leading-[0.98]
-    tracking-tight
+            className="
+              text-[2.8rem]
+              font-black
+              leading-[0.98]
+              tracking-tight
 
-    xs:text-[3.2rem]
+              xs:text-[3.2rem]
 
-    sm:text-6xl
-    sm:leading-[1]
+              sm:text-6xl
+              sm:leading-[1]
 
-    md:text-7xl
+              md:text-7xl
 
-    lg:text-7xl
-    xl:text-[5.5rem]
-  "
->
-  ABDOULAYE
+              lg:text-7xl
+              xl:text-[5.5rem]
+            "
+          >
+            ABDOULAYE
 
-  <br />
+            <br />
 
-  <span className="text-[#C89B7B]">
-    MAHAMAT
-  </span>
+            <span className="text-[#C89B7B]">
+              MAHAMAT
+            </span>
 
-  <br />
+            <br />
 
-  <span className="text-[#C89B7B]">
-    BOKHIT
-  </span>
-</h1>
+            <span className="text-[#C89B7B]">
+              BOKHIT
+            </span>
+          </h1>
 
           {/* =========================
               PROFESSIONAL AREAS
@@ -214,7 +214,7 @@ export default function Hero() {
               sm:tracking-[5px]
             "
           >
-            Network • Systems • Cybersecurity
+            Réseaux • Systèmes • Cybersécurité
           </p>
 
           {/* =========================
@@ -238,11 +238,11 @@ export default function Hero() {
           >
             <TypeAnimation
               sequence={[
-                "Network Engineer",
+                "Ingénieur Réseaux",
                 2000,
-                "Cybersecurity Engineer",
+                "Ingénieur Cybersécurité",
                 2000,
-                "ZTNA Specialist",
+                "Spécialiste ZTNA",
                 2000,
               ]}
               wrapper="span"
@@ -268,10 +268,10 @@ export default function Hero() {
               sm:leading-9
             "
           >
-            I design secure, scalable and modern IT
-            infrastructures with a focus on networking,
-            cybersecurity, virtualization and Zero Trust
-            Architecture.
+            Je conçois des infrastructures informatiques
+            sécurisées, évolutives et modernes, avec une
+            expertise particulière en réseaux, cybersécurité,
+            virtualisation et architecture Zero Trust.
           </p>
 
           {/* =========================
@@ -320,7 +320,7 @@ export default function Hero() {
             >
               <FaDownload />
 
-              Download CV
+              Télécharger mon CV
             </a>
 
             {/* View Projects */}
@@ -348,7 +348,7 @@ export default function Hero() {
                 sm:px-8
               "
             >
-              View Projects
+              Voir mes projets
 
               <FaArrowRight />
             </a>
@@ -397,7 +397,7 @@ export default function Hero() {
                   sm:text-base
                 "
               >
-                Projects
+                Projets
               </p>
             </div>
 
@@ -453,7 +453,7 @@ export default function Hero() {
                   sm:text-base
                 "
               >
-                Specialist
+                Spécialiste
               </p>
             </div>
 

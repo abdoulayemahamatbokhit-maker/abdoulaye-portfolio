@@ -22,15 +22,15 @@ export default function Navbar() {
 
   const links = [
     {
-      name: "Home",
+      name: "Accueil",
       href: "/#home",
     },
     {
-      name: "About",
+      name: "À propos",
       href: "/about",
     },
     {
-      name: "Projects",
+      name: "Projets",
       href: "/#projects",
     },
     {
@@ -96,7 +96,7 @@ export default function Navbar() {
           AMB
         </Link>
 
-        {/* DESKTOP MENU */}
+        {/* MENU DESKTOP */}
 
         <div
           className="
@@ -135,7 +135,7 @@ export default function Navbar() {
           ))}
         </div>
 
-        {/* MOBILE BUTTON */}
+        {/* BOUTON MOBILE */}
 
         <button
           type="button"
@@ -166,7 +166,7 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* MOBILE MENU */}
+      {/* MENU MOBILE */}
 
       <div
         className={`

@@ -12,272 +12,271 @@ export interface Lab {
 }
 
 export const labs: Lab[] = [
-  
   {
-  id: 1,
-  slug: "mpls-over-atm",
+    id: 1,
+    slug: "mpls-over-atm",
 
-  title: "MPLS Over ATM",
+    title: "MPLS sur ATM",
 
-  description:
-    "Deployment of an MPLS network over an ATM backbone with VRF isolation, LDP label distribution and OSPF routing.",
+    description:
+      "Déploiement d'un réseau MPLS sur une infrastructure ATM avec isolation par VRF, distribution des labels par LDP et routage OSPF.",
 
-  overview:
-    "This laboratory focused on building an MPLS infrastructure over an ATM backbone using Cisco routers. The implementation included customer routing with RIPv2, VRF creation for traffic isolation, ATM virtual circuit configuration, MPLS label exchange through LDP, OSPF deployment within the provider network, route redistribution, and end-to-end connectivity validation.",
+    overview:
+      "Ce laboratoire porte sur la mise en place d'une infrastructure MPLS sur un backbone ATM à l'aide de routeurs Cisco. L'implémentation comprend le routage client avec RIPv2, la création de VRF pour l'isolation du trafic, la configuration des circuits virtuels ATM, l'échange des labels MPLS via LDP, le déploiement d'OSPF au sein du réseau opérateur, la redistribution des routes et la validation de la connectivité de bout en bout.",
 
-  technologies: [
-    "Cisco IOS",
-    "MPLS",
-    "ATM",
-    "VRF",
-    "LDP",
-    "OSPF",
-    "RIPv2"
-  ],
+    technologies: [
+      "Cisco IOS",
+      "MPLS",
+      "ATM",
+      "VRF",
+      "LDP",
+      "OSPF",
+      "RIPv2",
+    ],
 
-  features: [
-    "Customer Routing with RIPv2",
-    "VRF Configuration",
-    "ATM Virtual Circuits",
-    "MPLS Label Distribution",
-    "OSPF Routing",
-    "Route Redistribution",
-    "End-to-End Connectivity Test"
-  ],
+    features: [
+      "Routage client avec RIPv2",
+      "Configuration des VRF",
+      "Circuits virtuels ATM",
+      "Distribution des labels MPLS",
+      "Routage OSPF",
+      "Redistribution des routes",
+      "Test de connectivité de bout en bout",
+    ],
 
-  pdf: "/pdf/labs/mpls-atm.pdf",
+    pdf: "/pdf/labs/mpls-atm.pdf",
 
-  image: "/images/projects/labs/mpls.png",
-},
+    image: "/images/projects/labs/mpls.png",
+  },
 
-{
-  id: 2,
-  slug: "mp-bgp-vpn-mpls",
+  {
+    id: 2,
+    slug: "mp-bgp-vpn-mpls",
 
-  title: "MP-BGP VPN MPLS",
+    title: "VPN MPLS avec MP-BGP",
 
-  description:
-    "Implementation of a Layer 3 MPLS VPN using MP-BGP, VRFs and IS-IS to securely connect multiple customer sites across a provider backbone.",
+    description:
+      "Mise en œuvre d'un VPN MPLS de couche 3 utilisant MP-BGP, les VRF et IS-IS afin de connecter de manière sécurisée plusieurs sites clients à travers un backbone opérateur.",
 
-  overview:
-    "This laboratory focused on designing and deploying a scalable MPLS Layer 3 VPN infrastructure. The project included customer routing with OSPF, VRF creation for traffic isolation, IS-IS deployment within the provider core, MP-BGP configuration for VPNv4 route exchange, MPLS activation across the backbone, route redistribution between OSPF and MP-BGP, and end-to-end connectivity validation between remote customer sites.",
+    overview:
+      "Ce laboratoire porte sur la conception et le déploiement d'une infrastructure VPN MPLS de couche 3 évolutive. Le projet comprend le routage client avec OSPF, la création de VRF pour l'isolation du trafic, le déploiement d'IS-IS au sein du cœur opérateur, la configuration de MP-BGP pour l'échange des routes VPNv4, l'activation de MPLS sur le backbone, la redistribution des routes entre OSPF et MP-BGP ainsi que la validation de la connectivité de bout en bout entre les différents sites clients.",
 
-  technologies: [
-    "Cisco IOS",
-    "MPLS",
-    "MP-BGP",
-    "IS-IS",
-    "OSPF",
-    "VRF",
-    "LDP"
-  ],
+    technologies: [
+      "Cisco IOS",
+      "MPLS",
+      "MP-BGP",
+      "IS-IS",
+      "OSPF",
+      "VRF",
+      "LDP",
+    ],
 
-  features: [
-    "VRF-based Traffic Isolation",
-    "Customer OSPF Routing",
-    "IS-IS Core Routing",
-    "MP-BGP VPNv4 Configuration",
-    "MPLS Backbone Deployment",
-    "Route Redistribution",
-    "End-to-End Connectivity Validation"
-  ],
+    features: [
+      "Isolation du trafic basée sur les VRF",
+      "Routage client OSPF",
+      "Routage du cœur avec IS-IS",
+      "Configuration MP-BGP VPNv4",
+      "Déploiement du backbone MPLS",
+      "Redistribution des routes",
+      "Validation de la connectivité de bout en bout",
+    ],
 
-  pdf: "/pdf/labs/mp-bgp-vpn-mpls.pdf",
+    pdf: "/pdf/labs/mp-bgp-vpn-mpls.pdf",
 
-  image: "/images/projects/labs/mpbgp.png",
-},
-{
-  id: 3,
-  slug: "dns-dhcp",
+    image: "/images/projects/labs/mpbgp.png",
+  },
 
-  title: "DNS & DHCP Infrastructure",
+  {
+    id: 3,
+    slug: "dns-dhcp",
 
-  description:
-    "Deployment of a Linux-based DNS and DHCP infrastructure using ISC DHCP Server and BIND9 to provide centralized IP address allocation and reliable name resolution.",
+    title: "Infrastructure DNS & DHCP",
 
-  overview:
-    "This laboratory focused on designing and deploying a complete network services infrastructure on Ubuntu Server. The project included DHCP configuration with static and dynamic IP allocation, primary and secondary DNS server deployment using BIND9, forward and reverse DNS zone configuration, interface setup, service validation, and end-to-end connectivity testing to ensure reliable network communication.",
+    description:
+      "Déploiement d'une infrastructure DNS et DHCP basée sur Linux avec ISC DHCP Server et BIND9 pour assurer l'attribution centralisée des adresses IP et la résolution fiable des noms.",
 
-  technologies: [
-    "Ubuntu Server",
-    "ISC DHCP Server",
-    "BIND9",
-    "DNS",
-    "DHCP",
-    "Linux",
-    "TCP/IP"
-  ],
+    overview:
+      "Ce laboratoire porte sur la conception et le déploiement d'une infrastructure complète de services réseau sur Ubuntu Server. Le projet comprend la configuration de DHCP avec attribution statique et dynamique des adresses IP, le déploiement de serveurs DNS primaire et secondaire avec BIND9, la configuration des zones DNS directes et inversées, la configuration des interfaces réseau, la validation des services et les tests de connectivité de bout en bout afin de garantir des communications réseau fiables.",
 
-  features: [
-    "DHCP Server Configuration",
-    "Static & Dynamic IP Assignment",
-    "Primary DNS Server",
-    "Secondary DNS Server",
-    "Forward & Reverse DNS Zones",
-    "DNS Resolution Testing",
-    "Network Connectivity Validation"
-  ],
+    technologies: [
+      "Ubuntu Server",
+      "ISC DHCP Server",
+      "BIND9",
+      "DNS",
+      "DHCP",
+      "Linux",
+      "TCP/IP",
+    ],
 
-  pdf: "/pdf/labs/dns.pdf",
+    features: [
+      "Configuration du serveur DHCP",
+      "Attribution statique et dynamique des adresses IP",
+      "Serveur DNS primaire",
+      "Serveur DNS secondaire",
+      "Zones DNS directes et inversées",
+      "Test de résolution DNS",
+      "Validation de la connectivité réseau",
+    ],
 
-  image: "/images/projects/labs/dns.png",
-},
-{
-  id: 4,
+    pdf: "/pdf/labs/dns.pdf",
 
-  slug: "patch-antenna",
+    image: "/images/projects/labs/dns.png",
+  },
 
-  title: "Microstrip Patch Antenna Design",
+  {
+    id: 4,
+    slug: "patch-antenna",
 
-  description:
-    "Design and electromagnetic simulation of a 2.4 GHz microstrip patch antenna using Ansys HFSS, including performance analysis and radiation pattern evaluation.",
+    title: "Conception d'une antenne patch microstrip",
 
-  overview:
-    "This laboratory focused on the complete design and simulation of a microstrip patch antenna operating at 2.4 GHz. The project covered substrate modeling with FR4, patch geometry creation, feed line implementation, excitation port configuration, radiation boundary definition, frequency sweep, S-parameter analysis, and 3D radiation pattern evaluation to assess antenna performance.",
+    description:
+      "Conception et simulation électromagnétique d'une antenne patch microstrip à 2,4 GHz avec Ansys HFSS, incluant l'analyse des performances et l'évaluation du diagramme de rayonnement.",
 
-  technologies: [
-    "Ansys HFSS",
-    "Microstrip Patch Antenna",
-    "Electromagnetic Simulation",
-    "RF Design",
-    "2.4 GHz",
-    "FR4 Substrate"
-  ],
+    overview:
+      "Ce laboratoire porte sur la conception et la simulation complète d'une antenne patch microstrip fonctionnant à 2,4 GHz. Le projet comprend la modélisation du substrat FR4, la création de la géométrie du patch, la conception de la ligne d'alimentation, la configuration du port d'excitation, la définition de la frontière de rayonnement, le balayage fréquentiel, l'analyse des paramètres S et l'évaluation du diagramme de rayonnement 3D afin d'analyser les performances de l'antenne.",
 
-  features: [
-    "Patch Antenna Design",
-    "FR4 Substrate Modeling",
-    "Feed Line Design",
-    "Lumped Port Excitation",
-    "S11 Return Loss Analysis",
-    "3D Radiation Pattern",
-    "Electric & Magnetic Field Simulation"
-  ],
+    technologies: [
+      "Ansys HFSS",
+      "Antenne patch microstrip",
+      "Simulation électromagnétique",
+      "Conception RF",
+      "2,4 GHz",
+    ],
 
-  pdf: "/pdf/labs/antenne-patch.pdf",
+    features: [
+      "Conception de l'antenne patch",
+      "Modélisation du substrat FR4",
+      "Conception de la ligne d'alimentation",
+      "Excitation par port lumped",
+      "Analyse de la perte de retour S11",
+      "Diagramme de rayonnement 3D",
+      "Simulation des champs électriques et magnétiques",
+    ],
 
-  image: "/images/projects/labs/patch.png",
-},
-{
-  id: 5,
+    pdf: "/pdf/labs/antenne-patch.pdf",
 
-  slug: "dipole-antenna",
+    image: "/images/projects/labs/patch.png",
+  },
 
-  title: "Dipole Antenna Design",
+  {
+    id: 5,
+    slug: "dipole-antenna",
 
-  description:
-    "Design and electromagnetic simulation of a 446 MHz dipole antenna using Ansys HFSS, including impedance matching and radiation pattern analysis.",
+    title: "Conception d'une antenne dipôle",
 
-  overview:
-    "This laboratory focused on the complete design and simulation of a half-wave dipole antenna operating at 446 MHz. The project included antenna geometry creation, feed structure implementation, simulation region definition, radiation setup, frequency sweep configuration, S-parameter analysis, and evaluation of the electric field distribution and radiation characteristics.",
+    description:
+      "Conception et simulation électromagnétique d'une antenne dipôle à 446 MHz avec Ansys HFSS, incluant l'analyse de l'adaptation d'impédance et du diagramme de rayonnement.",
 
-  technologies: [
-    "Ansys HFSS",
-    "Dipole Antenna",
-    "Electromagnetic Simulation",
-    "RF Design",
-    "446 MHz",
-    "S-Parameters"
-  ],
+    overview:
+      "Ce laboratoire porte sur la conception et la simulation complète d'une antenne dipôle demi-onde fonctionnant à 446 MHz. Le projet comprend la création de la géométrie de l'antenne, la mise en place de la structure d'alimentation, la définition de la région de simulation, la configuration des conditions de rayonnement, le paramétrage du balayage fréquentiel, l'analyse des paramètres S ainsi que l'évaluation de la distribution du champ électrique et des caractéristiques de rayonnement.",
 
-  features: [
-    "Dipole Antenna Modeling",
-    "Feed Structure Design",
-    "Radiation Boundary Setup",
-    "Frequency Sweep",
-    "S11 Return Loss Analysis",
-    "Electric Field Visualization",
-    "Radiation Pattern Evaluation"
-  ],
+    technologies: [
+      "Ansys HFSS",
+      "Antenne dipôle",
+      "Simulation électromagnétique",
+      "Conception RF",
+      "446 MHz",
+      "Paramètres S",
+    ],
 
-  pdf: "/pdf/labs/dipole.pdf",
+    features: [
+      "Modélisation de l'antenne dipôle",
+      "Conception de la structure d'alimentation",
+      "Configuration de la frontière de rayonnement",
+      "Balayage fréquentiel",
+      "Analyse de la perte de retour S11",
+      "Visualisation du champ électrique",
+      "Évaluation du diagramme de rayonnement",
+    ],
 
-  image: "/images/projects/labs/dipole.png",
-},
-{
-  id: 6,
+    pdf: "/pdf/labs/dipole.pdf",
 
-  slug: "ftth-network-architecture",
+    image: "/images/projects/labs/dipole.png",
+  },
 
-  title: "FTTH Network Architecture",
+  {
+    id: 6,
+    slug: "ftth-network-architecture",
 
-  description:
-    "Comparative study of FTTH network architectures, including P2P, PON and AON, with an analysis of fiber deployment models and next-generation passive optical technologies.",
+    title: "Architecture réseau FTTH",
 
-  overview:
-    "This project explored modern Fiber To The Home (FTTH) infrastructures used by Internet Service Providers. The study compared Point-to-Point (P2P), Passive Optical Network (PON) and Active Optical Network (AON) architectures, examined optical access components such as OLTs, ONTs and splitters, and analyzed the evolution of GPON, EPON, WDM-PON and OFDMA-PON technologies with respect to scalability, bandwidth and deployment cost.",
+    description:
+      "Étude comparative des architectures réseau FTTH, notamment P2P, PON et AON, avec analyse des modèles de déploiement de la fibre et des technologies optiques passives de nouvelle génération.",
 
-  technologies: [
-    "FTTH",
-    "GPON",
-    "EPON",
-    "PON",
-    "AON",
-    "OLT",
-    "ONT",
-    "Fiber Optics"
-  ],
+    overview:
+      "Ce projet porte sur l'étude des infrastructures modernes Fiber To The Home (FTTH) utilisées par les fournisseurs d'accès Internet. L'étude compare les architectures Point-to-Point (P2P), Passive Optical Network (PON) et Active Optical Network (AON), analyse les composants d'accès optique tels que les OLT, ONT et splitters, et étudie l'évolution des technologies GPON, EPON, WDM-PON et OFDMA-PON en fonction de leur évolutivité, de leur bande passante et de leur coût de déploiement.",
 
-  features: [
-    "P2P Architecture Analysis",
-    "Passive Optical Network (PON)",
-    "Active Optical Network (AON)",
-    "OLT & ONT Components",
-    "Optical Splitter Design",
-    "GPON & EPON Comparison",
-    "Next-Generation FTTH Technologies"
-  ],
+    technologies: [
+      "FTTH",
+      "GPON",
+      "EPON",
+      "PON",
+      "AON",
+      "OLT",
+      "ONT",
+      "Fibre optique",
+    ],
 
-  pdf: "/pdf/labs/ftth.pdf",
+    features: [
+      "Analyse de l'architecture P2P",
+      "Réseau optique passif (PON)",
+      "Réseau optique actif (AON)",
+      "Composants OLT et ONT",
+      "Conception des splitters optiques",
+      "Comparaison GPON et EPON",
+      "Technologies FTTH de nouvelle génération",
+    ],
 
-  image: "/images/projects/labs/ftth.png",
-},
-{
-  id: 7,
+    pdf: "/pdf/labs/ftth.pdf",
 
-  slug: "enterprise-network-security",
+    image: "/images/projects/labs/ftth.png",
+  },
 
-  title: "Enterprise Network Security",
+  {
+    id: 7,
+    slug: "enterprise-network-security",
 
-  description:
-    "Design and implementation of a secure enterprise network featuring network segmentation, high availability, access control, monitoring, and Linux network services.",
+    title: "Sécurité des réseaux d'entreprise",
 
-  overview:
-    "This project focused on building a secure enterprise network infrastructure using Cisco routers and Linux servers. The implementation included IP addressing, DHCP services, secure Wi-Fi deployment, HSRP for gateway redundancy, ACL-based traffic filtering, static routing, TFTP backup, Syslog monitoring, Apache web hosting, Squid proxy, DNS resolution, FTP services, and end-to-end connectivity validation across multiple network segments including internal and external DMZs.",
+    description:
+      "Conception et mise en œuvre d'un réseau d'entreprise sécurisé intégrant la segmentation réseau, la haute disponibilité, le contrôle d'accès, la supervision et différents services réseau Linux.",
 
-  technologies: [
-    "Cisco IOS",
-    "Linux",
-    "Apache",
-    "Squid Proxy",
-    "BIND9",
-    "VSFTPD",
-    "DHCP",
-    "DNS",
-    "HSRP",
-    "ACL",
-    "Syslog",
-    "TFTP"
-  ],
+    overview:
+      "Ce projet porte sur la conception d'une infrastructure réseau d'entreprise sécurisée à l'aide de routeurs Cisco et de serveurs Linux. L'implémentation comprend le plan d'adressage IP, les services DHCP, le déploiement d'un réseau Wi-Fi sécurisé, HSRP pour la redondance des passerelles, le filtrage du trafic basé sur les ACL, le routage statique, la sauvegarde TFTP, la supervision Syslog, l'hébergement Web avec Apache, le proxy Squid, la résolution DNS, les services FTP et la validation de la connectivité de bout en bout sur plusieurs segments réseau, notamment les DMZ internes et externes.",
 
-  features: [
-    "Enterprise IP Addressing Plan",
-    "DHCP Deployment",
-    "Secure Wi-Fi Configuration",
-    "HSRP High Availability",
-    "ACL-Based Traffic Filtering",
-    "Static Routing",
-    "TFTP Configuration Backup",
-    "Centralized Syslog Monitoring",
-    "Apache Web Server",
-    "Squid Proxy Server",
-    "DNS Server",
-    "FTP Server",
-    "End-to-End Connectivity Testing"
-  ],
+    technologies: [
+      "Cisco IOS",
+      "Linux",
+      "Apache",
+      "Squid Proxy",
+      "BIND9",
+      "VSFTPD",
+      "DHCP",
+      "DNS",
+      "HSRP",
+      "ACL",
+      "Syslog",
+      "TFTP",
+    ],
 
-  pdf: "/pdf/labs/securite-reseaux.pdf",
+    features: [
+      "Plan d'adressage IP d'entreprise",
+      "Déploiement du DHCP",
+      "Configuration d'un réseau Wi-Fi sécurisé",
+      "Haute disponibilité HSRP",
+      "Filtrage du trafic basé sur les ACL",
+      "Routage statique",
+      "Sauvegarde de configuration avec TFTP",
+      "Supervision Syslog centralisée",
+      "Serveur Web Apache",
+      "Serveur Proxy Squid",
+      "Serveur DNS",
+      "Serveur FTP",
+      "Tests de connectivité de bout en bout",
+    ],
 
-  image: "/images/projects/labs/security.png",
-},
+    pdf: "/pdf/labs/securite-reseaux.pdf",
+
+    image: "/images/projects/labs/security.png",
+  },
 ];

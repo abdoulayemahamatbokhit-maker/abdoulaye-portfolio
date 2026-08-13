@@ -98,17 +98,21 @@ export default async function LabDetailsPage({ params }: Props) {
             gap-10
 
             lg:grid-cols-2
-            lg:gap-16
+            lg:gap-14
+
+            xl:gap-16
           "
         >
 
-          {/* TEXT */}
+          {/* =========================
+              TEXT
+          ========================= */}
 
-          <div>
+          <div className="max-w-xl">
 
             <span
               className="
-                inline-block
+                inline-flex
                 rounded-full
                 bg-[#7B4F35]/20
                 px-4
@@ -127,13 +131,18 @@ export default async function LabDetailsPage({ params }: Props) {
             <h1
               className="
                 mt-6
+                max-w-2xl
                 text-4xl
                 font-bold
-                leading-tight
+                leading-[1.08]
+                tracking-tight
+                text-white
 
                 sm:text-5xl
 
-                lg:text-6xl
+                lg:text-5xl
+
+                xl:text-6xl
               "
             >
               {lab.title}
@@ -142,11 +151,13 @@ export default async function LabDetailsPage({ params }: Props) {
             <p
               className="
                 mt-6
+                max-w-2xl
                 text-base
                 leading-8
                 text-gray-400
 
                 sm:text-lg
+                sm:leading-8
               "
             >
               {lab.description}
@@ -154,39 +165,57 @@ export default async function LabDetailsPage({ params }: Props) {
 
           </div>
 
-          {/* IMAGE */}
+          {/* =========================
+              IMAGE
+          ========================= */}
 
-          <div
-            className="
-              relative
-              overflow-hidden
-              rounded-3xl
-              border
-              border-[#7B4F35]
-              bg-[#111111]
-              shadow-[0_25px_80px_rgba(123,79,53,0.20)]
-            "
-          >
-            <div className="relative aspect-video w-full">
-              <Image
-                src={lab.image}
-                alt={lab.title}
-                fill
-                priority
-                sizes="
-                  (max-width: 1024px) 100vw,
-                  50vw
-                "
-                className="
-                  object-contain
-                  p-2
-                  transition-transform
-                  duration-700
-                  hover:scale-105
-                "
-              />
-            </div>
-          </div>
+          {/* =========================
+    IMAGE
+========================= */}
+
+<div
+  className="
+    inline-flex
+    w-fit
+    max-w-full
+    justify-self-center
+    items-center
+    justify-center
+    overflow-hidden
+    rounded-3xl
+    border
+    border-[#7B4F35]
+    bg-[#111111]
+    p-3
+    shadow-[0_25px_80px_rgba(123,79,53,0.20)]
+
+    sm:p-4
+    lg:p-5
+  "
+>
+  <Image
+    src={lab.image}
+    alt={lab.title}
+    width={800}
+    height={1100}
+    priority
+    sizes="
+      (max-width: 1024px) 90vw,
+      520px
+    "
+    className="
+      block
+      h-auto
+      max-h-[520px]
+      w-auto
+      max-w-full
+      object-contain
+      transition-transform
+      duration-700
+      hover:scale-105
+    "
+  />
+</div>
 
         </section>
 

@@ -27,7 +27,7 @@ export default function Labs() {
       "
     >
       {/* =========================
-          BACKGROUND GRID
+          GRILLE D'ARRIÈRE-PLAN
       ========================= */}
 
       <div
@@ -69,7 +69,7 @@ export default function Labs() {
       />
 
       {/* =========================
-          CONTENT
+          CONTENU
       ========================= */}
 
       <div
@@ -86,7 +86,7 @@ export default function Labs() {
         "
       >
         {/* =========================
-            HEADER
+            EN-TÊTE
         ========================= */}
 
         <motion.div
@@ -124,7 +124,7 @@ export default function Labs() {
               sm:tracking-[6px]
             "
           >
-            Laboratory Projects
+            Projets de laboratoire
           </span>
 
           <h2
@@ -141,7 +141,7 @@ export default function Labs() {
               lg:text-5xl
             "
           >
-            Networking & Telecommunications Labs
+            Laboratoires Réseaux & Télécommunications
           </h2>
 
           <p
@@ -160,13 +160,13 @@ export default function Labs() {
               lg:text-lg
             "
           >
-            Practical laboratory projects completed during my Master's degree
-            in Network Engineering and Telecommunications.
+            Projets pratiques réalisés dans le cadre de mon
+            Master en Réseaux et Télécommunications.
           </p>
         </motion.div>
 
         {/* =========================
-            SWIPER
+            CARROUSEL
         ========================= */}
 
         <Swiper

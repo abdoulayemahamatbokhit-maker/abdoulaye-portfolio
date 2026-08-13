@@ -43,8 +43,8 @@ export default function Contact() {
     },
     {
       icon: <FaMapMarkerAlt />,
-      title: "Location",
-      value: "N'Djamena, Chad",
+      title: "Localisation",
+      value: "N'Djamena, Tchad",
       link:
         "https://www.google.com/maps/search/?api=1&query=N'Djamena,Chad",
       external: true,
@@ -65,7 +65,9 @@ export default function Contact() {
         lg:py-32
       "
     >
-      {/* GRID BACKGROUND */}
+      {/* =========================
+          ARRIÈRE-PLAN
+      ========================= */}
 
       <div
         className="
@@ -77,7 +79,9 @@ export default function Contact() {
         "
       />
 
-      {/* GLOW */}
+      {/* =========================
+          GLOW
+      ========================= */}
 
       <div
         className="
@@ -102,7 +106,9 @@ export default function Contact() {
         "
       />
 
-      {/* CONTENT */}
+      {/* =========================
+          CONTENU
+      ========================= */}
 
       <div
         className="
@@ -116,7 +122,9 @@ export default function Contact() {
           lg:px-8
         "
       >
-        {/* HEADING */}
+        {/* =========================
+            TITRE
+        ========================= */}
 
         <motion.div
           initial={{
@@ -162,7 +170,7 @@ export default function Contact() {
               lg:text-5xl
             "
           >
-            Let's Work Together
+            Travaillons ensemble
           </h2>
 
           <p
@@ -181,13 +189,15 @@ export default function Contact() {
               lg:text-lg
             "
           >
-            Feel free to contact me for networking,
-            cybersecurity, infrastructure projects
-            or professional opportunities.
+            N'hésitez pas à me contacter pour des projets
+            en réseau, cybersécurité, infrastructure informatique
+            ou pour toute opportunité professionnelle.
           </p>
         </motion.div>
 
-        {/* CONTACT CARDS */}
+        {/* =========================
+            CARTES DE CONTACT
+        ========================= */}
 
         <div
           className="
@@ -245,7 +255,7 @@ export default function Contact() {
                 sm:p-8
               "
             >
-              {/* ICON */}
+              {/* ICÔNE */}
 
               <div
                 className="
@@ -263,7 +273,7 @@ export default function Contact() {
                 {item.icon}
               </div>
 
-              {/* TITLE */}
+              {/* TITRE */}
 
               <h3
                 className="
@@ -276,7 +286,7 @@ export default function Contact() {
                 {item.title}
               </h3>
 
-              {/* VALUE */}
+              {/* VALEUR */}
 
               <p
                 className="
@@ -295,7 +305,9 @@ export default function Contact() {
           ))}
         </div>
 
-        {/* EMAIL BUTTON */}
+        {/* =========================
+            BOUTON EMAIL
+        ========================= */}
 
         <motion.div
           initial={{
@@ -346,7 +358,7 @@ export default function Contact() {
               sm:hover:scale-105
             "
           >
-            Send Email
+            Envoyer un email
           </a>
         </motion.div>
       </div>

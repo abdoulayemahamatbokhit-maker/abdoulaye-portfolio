@@ -16,36 +16,29 @@ interface ProjectCardProps {
   project: Project;
 }
 
-interface ProjectCardProps {
-  project: Project;
-}
-
 export default function ProjectCard({
   project,
 }: ProjectCardProps) {
   return (
-    <div
+    <article
       className="
         group
         flex
-        min-h-[620px]
-        h-auto
+        h-full
+        w-full
         flex-col
         overflow-hidden
         rounded-2xl
         border
-        border-transparent
+        border-[#222]
         bg-[#161616]
         shadow-lg
         transition-all
-        duration-300
+        duration-500
 
-        sm:min-h-[680px]
-
-        lg:h-[760px]
-        lg:min-h-0
-        lg:hover:-translate-y-2
-        lg:hover:border-[#7B4F35]
+        hover:-translate-y-2
+        hover:border-[#7B4F35]
+        hover:shadow-[0_25px_70px_rgba(123,79,53,0.25)]
       "
     >
       {/* =========================
@@ -55,11 +48,11 @@ export default function ProjectCard({
       <div
         className="
           relative
-          h-48
+          h-52
           w-full
           shrink-0
           overflow-hidden
-          bg-[#0f0f0f]
+          bg-[#0F0F0F]
 
           sm:h-56
         "
@@ -76,15 +69,14 @@ export default function ProjectCard({
           className="
             object-cover
             transition-transform
-            duration-500
-
-            lg:group-hover:scale-105
+            duration-700
+            group-hover:scale-105
           "
         />
       </div>
 
       {/* =========================
-          CONTENT
+          CONTENU
       ========================= */}
 
       <div
@@ -92,7 +84,7 @@ export default function ProjectCard({
           flex
           flex-1
           flex-col
-          p-5
+          p-6
 
           sm:p-7
 
@@ -100,24 +92,22 @@ export default function ProjectCard({
         "
       >
         {/* =========================
-            CATEGORY
+            CATÉGORIE
         ========================= */}
 
         {project.category && (
           <span
             className="
-              mb-4
-              inline-block
+              mb-5
               w-fit
+              shrink-0
               rounded-full
               bg-[#7B4F35]/20
-              px-3
+              px-4
               py-2
-              text-xs
+              text-sm
+              font-medium
               text-[#C89B7B]
-
-              sm:px-4
-              sm:text-sm
             "
           >
             {project.category}
@@ -125,11 +115,12 @@ export default function ProjectCard({
         )}
 
         {/* =========================
-            TITLE
+            TITRE
         ========================= */}
 
         <h3
           className="
+            shrink-0
             text-2xl
             font-bold
             leading-tight
@@ -145,20 +136,19 @@ export default function ProjectCard({
             DESCRIPTION
         ========================= */}
 
-        <div className="mt-5">
-          <p
-            className="
-              text-sm
-              leading-7
-              text-gray-400
+        <p
+          className="
+            mt-6
+            shrink-0
+            text-base
+            leading-8
+            text-gray-400
 
-              sm:text-base
-              sm:leading-8
-            "
-          >
-            {project.description}
-          </p>
-        </div>
+            sm:text-lg
+          "
+        >
+          {project.description}
+        </p>
 
         {/* =========================
             TECHNOLOGIES
@@ -166,8 +156,19 @@ export default function ProjectCard({
 
         {project.technologies &&
           project.technologies.length > 0 && (
-            <div className="mt-6">
-              <div className="flex flex-wrap gap-2">
+            <div
+              className="
+                mt-7
+                shrink-0
+              "
+            >
+              <div
+                className="
+                  flex
+                  flex-wrap
+                  gap-2
+                "
+              >
                 {project.technologies.map((tech) => (
                   <span
                     key={tech}
@@ -194,29 +195,47 @@ export default function ProjectCard({
           )}
 
         {/* =========================
-            BUTTON
+            VOIR LE PROJET
         ========================= */}
 
-        <div className="mt-auto pt-8">
+        <div
+          className="
+            mt-auto
+            shrink-0
+            pt-8
+          "
+        >
           <Link
             href={`/projects/${project.id}`}
             className="
               inline-flex
               items-center
               gap-2
+              py-2
               font-semibold
               text-[#C89B7B]
-              transition
+              transition-all
               duration-300
 
-              lg:hover:text-[#E0B18C]
+              hover:translate-x-1
+              hover:text-[#E0B18C]
             "
           >
-            View Project
-            <span className="text-lg">→</span>
+            Voir le projet
+
+            <span
+              className="
+                text-lg
+                transition-transform
+                duration-300
+                group-hover:translate-x-1
+              "
+            >
+              →
+            </span>
           </Link>
         </div>
       </div>
-    </div>
+    </article>
   );
 }

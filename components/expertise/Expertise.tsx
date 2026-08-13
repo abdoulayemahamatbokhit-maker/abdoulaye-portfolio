@@ -13,7 +13,7 @@ import { motion } from "framer-motion";
 const expertise = [
   {
     icon: <FaNetworkWired />,
-    title: "Network Engineering",
+    title: "Ingénierie Réseau",
     level: "★★★★★",
     skills: [
       "Cisco",
@@ -25,7 +25,7 @@ const expertise = [
   },
   {
     icon: <FaShieldAlt />,
-    title: "Cybersecurity",
+    title: "Cybersécurité",
     level: "★★★★★",
     skills: [
       "Zero Trust",
@@ -37,7 +37,7 @@ const expertise = [
   },
   {
     icon: <FaServer />,
-    title: "Systems Administration",
+    title: "Administration Systèmes",
     level: "★★★★☆",
     skills: [
       "Ubuntu Server",
@@ -49,7 +49,7 @@ const expertise = [
   },
   {
     icon: <FaCloud />,
-    title: "Virtualization",
+    title: "Virtualisation",
     level: "★★★★☆",
     skills: [
       "VMware",
@@ -59,7 +59,7 @@ const expertise = [
   },
   {
     icon: <MdMonitor />,
-    title: "Monitoring",
+    title: "Supervision",
     level: "★★★★☆",
     skills: [
       "Prometheus",
@@ -184,7 +184,7 @@ export default function Expertise() {
             sm:tracking-widest
           "
         >
-          PROFESSIONAL SKILLS
+          COMPÉTENCES PROFESSIONNELLES
         </motion.div>
 
         {/* Title */}
@@ -210,7 +210,7 @@ export default function Expertise() {
             md:text-6xl
           "
         >
-          My Expertise
+          Mes compétences
         </motion.h2>
 
         {/* Description */}
@@ -233,8 +233,9 @@ export default function Expertise() {
             sm:leading-8
           "
         >
-          Technologies and domains I use to design,
-          secure and manage modern IT infrastructures.
+          Technologies et domaines que j'utilise pour concevoir,
+          sécuriser et administrer des infrastructures informatiques
+          modernes.
         </motion.p>
 
         {/* Cards */}
@@ -330,6 +331,7 @@ export default function Expertise() {
               />
 
               <div className="relative z-10">
+
                 {/* Header */}
 
                 <div
@@ -427,6 +429,7 @@ export default function Expertise() {
                     </li>
                   ))}
                 </ul>
+
               </div>
             </motion.div>
           ))}

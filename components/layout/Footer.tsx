@@ -20,11 +20,14 @@ export default function Footer() {
         bg-black
         pt-20
         pb-8
+
         sm:pt-24
         sm:pb-10
       "
     >
-      {/* Glow */}
+      {/* =========================
+          GLOW
+      ========================= */}
 
       <div
         className="
@@ -60,7 +63,9 @@ export default function Footer() {
           lg:px-8
         "
       >
-        {/* Main Footer */}
+        {/* =========================
+            CONTENU PRINCIPAL
+        ========================= */}
 
         <div
           className="
@@ -71,7 +76,9 @@ export default function Footer() {
             md:gap-16
           "
         >
-          {/* ABOUT */}
+          {/* =========================
+              À PROPOS
+          ========================= */}
 
           <div>
             <h3
@@ -102,14 +109,17 @@ export default function Footer() {
                 sm:leading-8
               "
             >
-              Network • Systems • Cybersecurity Engineer
-              specializing in secure infrastructures,
-              Zero Trust Architecture and modern IT
-              solutions.
+              Ingénieur Réseaux • Systèmes •
+              Cybersécurité spécialisé dans les
+              infrastructures sécurisées, l'architecture
+              Zero Trust et les solutions informatiques
+              modernes.
             </p>
           </div>
 
-          {/* QUICK LINKS */}
+          {/* =========================
+              LIENS RAPIDES
+          ========================= */}
 
           <div>
             <h4
@@ -123,7 +133,7 @@ export default function Footer() {
                 sm:text-xl
               "
             >
-              Quick Links
+              Liens rapides
             </h4>
 
             <div
@@ -145,7 +155,7 @@ export default function Footer() {
                   hover:text-[#C89B7B]
                 "
               >
-                Home
+                Accueil
               </Link>
 
               <Link
@@ -155,7 +165,17 @@ export default function Footer() {
                   hover:text-[#C89B7B]
                 "
               >
-                About
+                À propos
+              </Link>
+
+              <Link
+                href="/#expertise"
+                className="
+                  transition
+                  hover:text-[#C89B7B]
+                "
+              >
+                Expertise
               </Link>
 
               <Link
@@ -165,7 +185,7 @@ export default function Footer() {
                   hover:text-[#C89B7B]
                 "
               >
-                Projects
+                Projets
               </Link>
 
               <Link
@@ -175,7 +195,7 @@ export default function Footer() {
                   hover:text-[#C89B7B]
                 "
               >
-                Labs
+                Laboratoires
               </Link>
 
               <Link
@@ -190,7 +210,9 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* SOCIAL */}
+          {/* =========================
+              RÉSEAUX SOCIAUX
+          ========================= */}
 
           <div>
             <h4
@@ -204,10 +226,11 @@ export default function Footer() {
                 sm:text-xl
               "
             >
-              Connect With Me
+              Me contacter
             </h4>
 
             <div className="flex flex-wrap gap-4 sm:gap-5">
+
               {/* EMAIL */}
 
               <a
@@ -227,6 +250,7 @@ export default function Footer() {
                   text-gray-400
                   transition-all
                   duration-500
+
                   hover:-translate-y-2
                   hover:border-[#7B4F35]
                   hover:text-[#C89B7B]
@@ -260,6 +284,7 @@ export default function Footer() {
                   text-gray-400
                   transition-all
                   duration-500
+
                   hover:-translate-y-2
                   hover:border-[#7B4F35]
                   hover:text-[#C89B7B]
@@ -293,6 +318,7 @@ export default function Footer() {
                   text-gray-400
                   transition-all
                   duration-500
+
                   hover:-translate-y-2
                   hover:border-[#7B4F35]
                   hover:text-[#C89B7B]
@@ -326,6 +352,7 @@ export default function Footer() {
                   text-gray-400
                   transition-all
                   duration-500
+
                   hover:-translate-y-2
                   hover:border-[#7B4F35]
                   hover:text-[#C89B7B]
@@ -339,7 +366,7 @@ export default function Footer() {
               </a>
             </div>
 
-            {/* Email text */}
+            {/* EMAIL */}
 
             <p
               className="
@@ -354,7 +381,9 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Divider */}
+        {/* =========================
+            SÉPARATEUR
+        ========================= */}
 
         <div
           className="
@@ -367,7 +396,9 @@ export default function Footer() {
           "
         />
 
-        {/* Bottom */}
+        {/* =========================
+            BAS DU FOOTER
+        ========================= */}
 
         <div
           className="
@@ -391,14 +422,16 @@ export default function Footer() {
             "
           >
             © 2026 Abdoulaye Mahamat Bokhit.
-            All rights reserved.
+            Tous droits réservés.
           </p>
 
-          {/* Back To Top */}
+          {/* =========================
+              RETOUR EN HAUT
+          ========================= */}
 
           <a
             href="#home"
-            aria-label="Back to top"
+            aria-label="Retour en haut"
             className="
               flex
               h-12
@@ -413,6 +446,7 @@ export default function Footer() {
               text-gray-400
               transition-all
               duration-500
+
               hover:-translate-y-2
               hover:border-[#7B4F35]
               hover:text-[#C89B7B]

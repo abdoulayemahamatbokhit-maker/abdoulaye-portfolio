@@ -82,7 +82,6 @@ export default function About() {
           lg:px-8
         "
       >
-
         {/* =========================
             MAIN SECTION
         ========================= */}
@@ -97,7 +96,6 @@ export default function About() {
             lg:gap-24
           "
         >
-
           {/* =========================
               PHOTO
           ========================= */}
@@ -202,7 +200,6 @@ export default function About() {
               once: true,
             }}
           >
-
             {/* Badge */}
 
             <div
@@ -221,7 +218,7 @@ export default function About() {
                 sm:text-sm
               "
             >
-              ABOUT ME
+              À PROPOS DE MOI
             </div>
 
             {/* Title */}
@@ -241,11 +238,12 @@ export default function About() {
                 lg:text-6xl
               "
             >
-              Network, Systems &
+              Réseaux, Systèmes &
+
               <br />
 
               <span className="text-[#C89B7B]">
-                Cybersecurity Engineer
+                Cybersécurité
               </span>
             </h2>
 
@@ -264,23 +262,25 @@ export default function About() {
                 sm:leading-9
               "
             >
-              I am Abdoulaye Mahamat Bokhit, a Network, Systems and
-              Cybersecurity Engineer focused on designing, deploying and
-              securing modern IT infrastructures.
+              Je suis Abdoulaye Mahamat Bokhit, ingénieur
+              Réseaux, Systèmes et Cybersécurité, spécialisé
+              dans la conception, le déploiement et la
+              sécurisation d'infrastructures informatiques modernes.
 
               <br />
               <br />
 
-              My expertise focuses on secure infrastructures,
-              virtualization, monitoring platforms and Zero Trust
-              architectures.
+              Mon expertise porte principalement sur les
+              infrastructures sécurisées, la virtualisation,
+              les plateformes de supervision et les architectures
+              Zero Trust.
 
               <br />
               <br />
 
-              I designed and implemented ZTNA, a Zero Trust Network
-              Access platform integrating Keycloak, Pomerium,
-              Cloudflare Tunnel, Prometheus and Grafana.
+              J'ai conçu et mis en œuvre une plateforme ZTNA
+              (Zero Trust Network Access) intégrant Keycloak,
+              Pomerium, Cloudflare Tunnel, Prometheus et Grafana.
             </p>
 
             {/* =========================
@@ -299,7 +299,6 @@ export default function About() {
                 sm:flex-wrap
               "
             >
-
               <a
                 href="/pdf/cv.pdf"
                 className="
@@ -319,7 +318,7 @@ export default function About() {
                   hover:shadow-[0_15px_40px_rgba(123,79,53,0.35)]
                 "
               >
-                Download CV
+                Télécharger mon CV
               </a>
 
               <a
@@ -341,9 +340,8 @@ export default function About() {
                   hover:scale-105
                 "
               >
-                Contact Me
+                Me contacter
               </a>
-
             </div>
 
             {/* =========================
@@ -364,17 +362,13 @@ export default function About() {
                 sm:text-base
               "
             >
-
               <div className="flex items-center gap-3">
                 <FaMapMarkerAlt className="shrink-0 text-[#C89B7B]" />
 
-                <span>N'Djamena, Chad</span>
+                <span>N'Djamena, Tchad</span>
               </div>
-
             </div>
-
           </motion.div>
-
         </div>
 
         {/* =========================
@@ -396,12 +390,11 @@ export default function About() {
             lg:gap-8
           "
         >
-
           {[
             {
               icon: <FaProjectDiagram />,
               value: "5+",
-              label: "Projects Completed",
+              label: "Projets réalisés",
             },
             {
               icon: <FaNetworkWired />,
@@ -411,10 +404,9 @@ export default function About() {
             {
               icon: <FaShieldAlt />,
               value: "ZTNA",
-              label: "Zero Trust Specialist",
+              label: "Spécialiste Zero Trust",
             },
           ].map((item, index) => (
-
             <motion.div
               key={index}
               initial={{
@@ -452,7 +444,6 @@ export default function About() {
                 lg:p-10
               "
             >
-
               <div
                 className="
                   mb-5
@@ -482,13 +473,9 @@ export default function About() {
               <p className="mt-3 text-gray-400">
                 {item.label}
               </p>
-
             </motion.div>
-
           ))}
-
         </div>
-
       </div>
     </section>
   );

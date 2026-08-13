@@ -14,42 +14,47 @@ interface LabCardProps {
 export default function LabCard({ lab }: LabCardProps) {
   return (
     <motion.article
+      whileHover={{
+        y: -8,
+        scale: 1.01,
+      }}
       transition={{
         duration: 0.3,
-      }}
-      whileHover={{
-        y: -10,
-        scale: 1.02,
       }}
       className="
         group
         flex
-        min-h-[600px]
-        h-auto
+        h-[760px]
+        w-full
         flex-col
         overflow-hidden
         rounded-3xl
         border
         border-[#2B2B2B]
         bg-[#111111]
-        p-5
+        p-6
         transition-all
         duration-500
 
-        sm:min-h-[650px]
-        sm:p-8
+        hover:border-[#7B4F35]
+        hover:shadow-[0_25px_70px_rgba(123,79,53,0.35)]
 
-        lg:min-h-0
-        lg:h-[650px]
-        lg:hover:border-[#7B4F35]
-        lg:hover:shadow-[0_25px_70px_rgba(123,79,53,0.35)]
+        sm:p-8
       "
     >
       {/* =========================
           IMAGE
       ========================= */}
 
-      <div className="flex shrink-0 justify-center">
+      <div
+        className="
+          flex
+          h-[150px]
+          shrink-0
+          items-center
+          justify-center
+        "
+      >
         <div
           className="
             relative
@@ -58,13 +63,9 @@ export default function LabCard({ lab }: LabCardProps) {
             overflow-hidden
             rounded-2xl
             bg-[#0B0B0B]
-            transition-transform
-            duration-500
 
-            sm:h-40
-            sm:w-40
-
-            lg:group-hover:scale-105
+            sm:h-36
+            sm:w-36
           "
         >
           <Image
@@ -73,168 +74,190 @@ export default function LabCard({ lab }: LabCardProps) {
             fill
             sizes="
               (max-width: 640px) 128px,
-              160px
+              144px
             "
             className="
               object-contain
               transition-transform
               duration-500
-
-              lg:group-hover:scale-105
+              group-hover:scale-105
             "
           />
         </div>
       </div>
 
       {/* =========================
-          TITLE
+          MAIN CONTENT
       ========================= */}
 
-      <div className="mt-6 sm:mt-8">
-        <h3
-          className="
-            text-center
-            text-2xl
-            font-bold
-            leading-tight
-            text-white
+      <div className="flex min-h-0 flex-1 flex-col">
 
-            sm:text-3xl
+        {/* =========================
+            TITLE
+        ========================= */}
+
+        <div
+          className="
+            flex
+            min-h-[96px]
+            items-center
+            justify-center
+            pt-4
           "
         >
-          {lab.title}
-        </h3>
-      </div>
-
-      {/* =========================
-          DESCRIPTION
-      ========================= */}
-
-      <div className="mt-5">
-        <p
-          className="
-            text-center
-            text-sm
-            leading-7
-            text-gray-400
-
-            sm:text-base
-            sm:leading-8
-          "
-        >
-          {lab.description}
-        </p>
-      </div>
-
-      {/* =========================
-          TECHNOLOGIES
-      ========================= */}
-
-      <div
-        className="
-          mt-6
-          flex
-          flex-wrap
-          content-start
-          justify-center
-          gap-2
-        "
-      >
-        {lab.technologies.map((tech) => (
-          <span
-            key={tech}
+          <h3
             className="
-              rounded-full
-              border
-              border-[#7B4F35]
-              bg-[#7B4F35]/10
-              px-3
-              py-1.5
-              text-xs
-              font-medium
-              text-[#C89B7B]
+              w-full
+              text-center
+              text-2xl
+              font-bold
+              leading-tight
+              text-white
 
-              sm:px-3
-              sm:py-1
+              sm:text-3xl
             "
           >
-            {tech}
-          </span>
-        ))}
-      </div>
+            {lab.title}
+          </h3>
+        </div>
 
-      {/* =========================
-          BUTTONS
-      ========================= */}
+        {/* =========================
+            DESCRIPTION
+        ========================= */}
 
-      <div
-        className="
-          mt-auto
-          flex
-          flex-col
-          gap-3
-          pt-8
-
-          sm:flex-row
-          sm:gap-4
-        "
-      >
-        {/* DETAILS */}
-
-        <Link
-          href={`/labs/${lab.slug}`}
+        <div
           className="
-            flex
-            h-12
-            w-full
-            items-center
-            justify-center
-            gap-2
-            rounded-xl
-            border
-            border-[#7B4F35]
-            font-semibold
-            text-white
-            transition-all
-            duration-300
-
-            lg:h-14
-            lg:flex-1
-            lg:hover:bg-[#7B4F35]/15
+            mt-4
+            min-h-[190px]
           "
         >
-          <FaExternalLinkAlt />
-          Details
-        </Link>
+          <p
+            className="
+              text-center
+              text-sm
+              leading-7
+              text-gray-400
 
-        {/* PDF */}
+              sm:text-base
+              sm:leading-8
+            "
+          >
+            {lab.description}
+          </p>
+        </div>
 
-        <a
-          href={lab.pdf}
-          target="_blank"
-          rel="noopener noreferrer"
+        {/* =========================
+            TECHNOLOGIES
+        ========================= */}
+
+        <div
           className="
-            flex
-            h-12
-            w-full
-            items-center
-            justify-center
-            gap-2
-            rounded-xl
-            bg-[#7B4F35]
-            font-semibold
-            text-white
-            transition-all
-            duration-300
-
-            lg:h-14
-            lg:flex-1
-            lg:hover:bg-[#946246]
+            mt-2
+            min-h-[105px]
           "
         >
-          <FaFilePdf />
-          PDF
-        </a>
+          <div
+            className="
+              flex
+              flex-wrap
+              justify-center
+              gap-2
+            "
+          >
+            {lab.technologies.map((tech) => (
+              <span
+                key={tech}
+                className="
+                  rounded-full
+                  border
+                  border-[#7B4F35]
+                  bg-[#7B4F35]/10
+                  px-3
+                  py-1.5
+                  text-xs
+                  font-medium
+                  text-[#C89B7B]
+
+                  sm:text-sm
+                "
+              >
+                {tech}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* =========================
+            BUTTONS
+        ========================= */}
+
+        <div
+          className="
+            mt-auto
+            flex
+            gap-4
+            pt-6
+          "
+        >
+          {/* DETAILS */}
+
+          <Link
+            href={`/labs/${lab.slug}`}
+            className="
+              flex
+              h-14
+              flex-1
+              items-center
+              justify-center
+              gap-2
+              rounded-xl
+              border
+              border-[#7B4F35]
+              font-semibold
+              text-white
+              transition-all
+              duration-300
+
+              hover:bg-[#7B4F35]/15
+            "
+          >
+            <FaExternalLinkAlt />
+
+            <span>
+              Détails
+            </span>
+          </Link>
+
+          {/* PDF */}
+
+          <a
+            href={lab.pdf}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="
+              flex
+              h-14
+              flex-1
+              items-center
+              justify-center
+              gap-2
+              rounded-xl
+              bg-[#7B4F35]
+              font-semibold
+              text-white
+              transition-all
+              duration-300
+
+              hover:bg-[#946246]
+            "
+          >
+            <FaFilePdf />
+
+            <span>
+              Rapport PDF
+            </span>
+          </a>
+        </div>
       </div>
     </motion.article>
   );

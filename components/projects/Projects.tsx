@@ -13,13 +13,18 @@ export default function Projects() {
     <section
       id="projects"
       className="
+        relative
+        scroll-mt-24
         bg-[#0B0B0B]
-        py-20
+        pt-28
+        pb-20
         text-white
 
-        sm:py-24
+        sm:pt-32
+        sm:pb-24
 
-        lg:py-28
+        lg:pt-36
+        lg:pb-28
       "
     >
       <div
@@ -35,7 +40,7 @@ export default function Projects() {
         "
       >
         {/* =========================
-            TITLE
+            TITRE
         ========================= */}
 
         <h2
@@ -50,7 +55,7 @@ export default function Projects() {
             md:text-5xl
           "
         >
-          Featured Projects
+          Projets réalisés
         </h2>
 
         {/* =========================
@@ -72,8 +77,8 @@ export default function Projects() {
             sm:leading-8
           "
         >
-          A selection of engineering projects focused on networking,
-          cybersecurity and infrastructure.
+          Une sélection de projets d'ingénierie axés sur les réseaux,
+          la cybersécurité et les infrastructures informatiques.
         </p>
 
         {/* =========================

@@ -41,32 +41,32 @@ const projects: Project[] = [
     category: "Zero Trust",
 
     description:
-      "A Zero Trust Network Access (ZTNA) platform built to secure enterprise applications using identity-based authentication, policy-based authorization and continuous verification.",
+      "Une plateforme Zero Trust Network Access (ZTNA) conçue pour sécuriser les applications d'entreprise grâce à une authentification basée sur l'identité, une autorisation basée sur des politiques et une vérification continue.",
 
     overview:
-      "This project demonstrates the implementation of a complete Zero Trust Network Access architecture using modern open-source technologies. It enables secure access to internal web applications without exposing the corporate network. The solution combines Identity and Access Management (IAM), reverse proxy, secure authentication and real-time monitoring to provide a scalable and enterprise-grade security platform.",
+      "Ce projet présente la mise en œuvre d'une architecture complète Zero Trust Network Access à l'aide de technologies open source modernes. La solution permet un accès sécurisé aux applications web internes sans exposer directement le réseau de l'entreprise. Elle combine la gestion des identités et des accès (IAM), un reverse proxy, une authentification sécurisée et une supervision en temps réel afin de fournir une plateforme de sécurité évolutive et adaptée aux environnements professionnels.",
 
     objectives: [
-      "Secure internal web applications",
-      "Implement Identity-Based Access Control",
-      "Replace traditional VPN access",
-      "Centralize authentication using Keycloak",
-      "Monitor infrastructure with Prometheus and Grafana",
+      "Sécuriser les applications web internes",
+      "Mettre en place un contrôle d'accès basé sur l'identité",
+      "Remplacer l'accès traditionnel par VPN",
+      "Centraliser l'authentification avec Keycloak",
+      "Superviser l'infrastructure avec Prometheus et Grafana",
     ],
 
     challenges:
-      "The main challenge was integrating multiple open-source technologies into a secure Zero Trust architecture while maintaining high availability, scalability and ease of administration.",
+      "Le principal défi consistait à intégrer plusieurs technologies open source au sein d'une architecture Zero Trust sécurisée tout en garantissant une haute disponibilité, une bonne évolutivité et une administration simplifiée.",
 
     solution:
-      "The platform uses Keycloak as the Identity Provider, Pomerium as the identity-aware access proxy, Nginx as the reverse proxy and Cloudflare for DNS and SSL protection. Monitoring is provided through Prometheus, Node Exporter and Grafana.",
+      "La plateforme utilise Keycloak comme fournisseur d'identité, Pomerium comme proxy d'accès basé sur l'identité, Nginx comme reverse proxy et Cloudflare pour le DNS et la protection SSL. La supervision est assurée par Prometheus, Node Exporter et Grafana.",
 
     features: [
-      "Single Sign-On (SSO)",
-      "Identity-Based Authentication",
-      "Policy-Based Authorization",
-      "HTTPS Reverse Proxy",
-      "Real-Time Monitoring",
-      "Zero Trust Security",
+      "Authentification unique (SSO)",
+      "Authentification basée sur l'identité",
+      "Autorisation basée sur des politiques",
+      "Reverse Proxy HTTPS",
+      "Supervision en temps réel",
+      "Sécurité Zero Trust",
     ],
 
     technologies: [
@@ -88,82 +88,82 @@ const projects: Project[] = [
         icon: "☁️",
         title: "Cloudflare",
         description:
-          "Provides DNS resolution, SSL termination and edge protection before requests reach the infrastructure.",
+          "Fournit la résolution DNS, la terminaison SSL et une protection en périphérie avant que les requêtes n'atteignent l'infrastructure.",
       },
       {
         icon: "🌐",
         title: "Nginx",
         description:
-          "Acts as the reverse proxy handling secure HTTPS connections.",
+          "Agit comme reverse proxy et gère les connexions HTTPS sécurisées.",
       },
       {
         icon: "🔐",
         title: "Pomerium",
         description:
-          "Identity-aware access gateway enforcing Zero Trust policies.",
+          "Passerelle d'accès basée sur l'identité qui applique les politiques Zero Trust.",
       },
       {
         icon: "👤",
         title: "Keycloak",
         description:
-          "Provides centralized identity management, SSO and authentication.",
+          "Fournit la gestion centralisée des identités, le SSO et l'authentification.",
       },
       {
         icon: "📊",
-        title: "Monitoring",
+        title: "Supervision",
         description:
-          "Prometheus, Grafana and Node Exporter provide real-time monitoring.",
+          "Prometheus, Grafana et Node Exporter assurent la supervision de l'infrastructure en temps réel.",
       },
     ],
 
     timeline: [
       {
-        title: "Infrastructure Preparation",
+        title: "Préparation de l'infrastructure",
         description:
-          "Ubuntu servers were installed and network connectivity configured.",
+          "Les serveurs Ubuntu ont été installés et la connectivité réseau a été configurée.",
       },
       {
-        title: "Identity Management",
+        title: "Gestion des identités",
         description:
-          "Keycloak was deployed and configured for authentication and SSO.",
+          "Keycloak a été déployé et configuré pour assurer l'authentification et le SSO.",
       },
       {
-        title: "ZTNA Gateway",
+        title: "Passerelle ZTNA",
         description:
-          "Pomerium was configured to secure application access.",
+          "Pomerium a été configuré afin de sécuriser l'accès aux applications.",
       },
       {
         title: "Reverse Proxy",
         description:
-          "Nginx and Cloudflare were integrated for HTTPS and DNS.",
+          "Nginx et Cloudflare ont été intégrés pour la gestion du HTTPS et du DNS.",
       },
       {
-        title: "Monitoring",
+        title: "Supervision",
         description:
-          "Prometheus, Grafana and Node Exporter were deployed.",
+          "Prometheus, Grafana et Node Exporter ont été déployés.",
       },
       {
         title: "Validation",
         description:
-          "Authentication, monitoring and security policies were tested.",
+          "L'authentification, la supervision et les politiques de sécurité ont été testées.",
       },
     ],
 
     guides: [
       {
-        title: "Keycloak Configuration Guide",
+        title: "Guide de configuration de Keycloak",
         file: "/pdf/ztna/keycloak.pdf",
       },
       {
-        title: "Pomerium Configuration Guide",
+        title: "Guide de configuration de Pomerium",
         file: "/pdf/ztna/pomerium.pdf",
       },
       {
-        title: "Monitoring Stack Guide",
+        title: "Guide de la plateforme de supervision",
         file: "/pdf/ztna/report.pdf",
       },
       {
-        title: "Web Server Configuration Guide",
+        title: "Guide de configuration du serveur Web",
         file: "/pdf/ztna/serveur_web.pdf",
       },
     ],
@@ -172,43 +172,43 @@ const projects: Project[] = [
   {
     id: "enterprise-network-security",
 
-    title: "Enterprise Network Security",
+    title: "Sécurité des réseaux d'entreprise",
 
-    category: "Network Security",
+    category: "Sécurité réseau",
 
     description:
-      "A secure enterprise network architecture featuring DMZ segmentation, high availability, Linux network services, traffic filtering, monitoring and secure Internet access using Cisco and Linux technologies.",
+      "Une architecture réseau d'entreprise sécurisée intégrant la segmentation DMZ, la haute disponibilité, les services réseau Linux, le filtrage du trafic, la supervision et un accès sécurisé à Internet à l'aide de technologies Cisco et Linux.",
 
     overview:
-      "This project demonstrates the design and implementation of a complete enterprise network infrastructure using Cisco routers, switches and Linux servers. The solution includes internal and external DMZs, HSRP redundancy, ACL security, DNS, DHCP, Apache, Squid Proxy, FTP, Syslog and TFTP services.",
+      "Ce projet présente la conception et la mise en œuvre d'une infrastructure réseau d'entreprise complète à l'aide de routeurs, commutateurs Cisco et serveurs Linux. La solution comprend des DMZ internes et externes, une redondance HSRP, des ACL de sécurité, ainsi que des services DNS, DHCP, Apache, Squid Proxy, FTP, Syslog et TFTP.",
 
     objectives: [
-      "Design a secure enterprise network",
-      "Implement DMZ segmentation",
-      "Deploy HSRP redundancy",
-      "Configure Linux network services",
-      "Secure traffic using ACLs",
-      "Validate end-to-end connectivity",
+      "Concevoir un réseau d'entreprise sécurisé",
+      "Mettre en place une segmentation DMZ",
+      "Déployer une redondance HSRP",
+      "Configurer les services réseau Linux",
+      "Sécuriser le trafic avec des ACL",
+      "Valider la connectivité de bout en bout",
     ],
 
     challenges:
-      "Integrating multiple Cisco and Linux services while maintaining redundancy, scalability and security across all network zones.",
+      "L'intégration de plusieurs services Cisco et Linux tout en maintenant la redondance, l'évolutivité et la sécurité sur l'ensemble des différentes zones du réseau.",
 
     solution:
-      "The solution combines Cisco IOS routing and switching with Linux-based services including Apache, BIND9, ISC DHCP Server, Squid Proxy, VSFTPD, Syslog and TFTP.",
+      "La solution combine le routage et la commutation Cisco IOS avec des services basés sur Linux, notamment Apache, BIND9, ISC DHCP Server, Squid Proxy, VSFTPD, Syslog et TFTP.",
 
     features: [
-      "Enterprise IP Addressing",
-      "Internal & External DMZ",
-      "HSRP High Availability",
-      "Access Control Lists",
-      "Apache Web Server",
-      "Squid Proxy",
-      "DNS Server",
-      "DHCP Server",
-      "FTP Server",
-      "Centralized Syslog",
-      "TFTP Backup",
+      "Plan d'adressage IP d'entreprise",
+      "DMZ interne et externe",
+      "Haute disponibilité HSRP",
+      "Listes de contrôle d'accès (ACL)",
+      "Serveur Web Apache",
+      "Proxy Squid",
+      "Serveur DNS",
+      "Serveur DHCP",
+      "Serveur FTP",
+      "Syslog centralisé",
+      "Sauvegarde TFTP",
     ],
 
     technologies: [
@@ -216,12 +216,8 @@ const projects: Project[] = [
       "HSRP",
       "ACL",
       "Apache",
-      "BIND9",
       "ISC DHCP",
       "Squid",
-      "VSFTPD",
-      "Syslog",
-      "TFTP",
     ],
 
     image: "/images/projects/labs/securite.png",
@@ -231,73 +227,73 @@ const projects: Project[] = [
     architecture: [
       {
         icon: "🌐",
-        title: "Cisco Infrastructure",
+        title: "Infrastructure Cisco",
         description:
-          "Cisco routers and switches provide routing, switching and VLAN segmentation.",
+          "Les routeurs et commutateurs Cisco assurent le routage, la commutation et la segmentation des VLAN.",
       },
       {
         icon: "🛡️",
         title: "HSRP",
         description:
-          "Provides gateway redundancy and high availability.",
+          "Assure la redondance de la passerelle et la haute disponibilité du réseau.",
       },
       {
         icon: "🔒",
-        title: "Access Control Lists",
+        title: "Listes de contrôle d'accès",
         description:
-          "ACLs filter traffic between LAN, DMZ and administrative networks.",
+          "Les ACL filtrent le trafic entre les réseaux LAN, DMZ et les réseaux d'administration.",
       },
       {
         icon: "🖥️",
-        title: "Linux Services",
+        title: "Services Linux",
         description:
-          "Apache, BIND9, ISC DHCP, Squid Proxy, VSFTPD, Syslog and TFTP services.",
+          "Les services Apache, BIND9, ISC DHCP, Squid Proxy, VSFTPD, Syslog et TFTP sont déployés sur Linux.",
       },
     ],
 
     timeline: [
       {
-        title: "Network Design",
+        title: "Conception du réseau",
         description:
-          "Designed the enterprise topology and IP addressing plan.",
+          "Conception de la topologie d'entreprise et du plan d'adressage IP.",
       },
       {
-        title: "Routing & Switching",
+        title: "Routage et commutation",
         description:
-          "Configured Cisco routers, switches and HSRP redundancy.",
+          "Configuration des routeurs, des commutateurs Cisco et de la redondance HSRP.",
       },
       {
-        title: "Linux Services",
+        title: "Services Linux",
         description:
-          "Installed Apache, DNS, DHCP, FTP and Proxy services.",
+          "Installation et configuration des services Apache, DNS, DHCP, FTP et Proxy.",
       },
       {
-        title: "Security",
+        title: "Sécurité",
         description:
-          "Configured ACLs and isolated the internal and external DMZs.",
+          "Configuration des ACL et isolation des DMZ internes et externes.",
       },
       {
-        title: "Testing",
+        title: "Tests",
         description:
-          "Validated connectivity, redundancy and network security.",
+          "Validation de la connectivité, de la redondance et de la sécurité du réseau.",
       },
     ],
 
     guides: [
       {
-        title: "Enterprise Network Security Report",
+        title: "Rapport sur la sécurité du réseau d'entreprise",
         file: "/pdf/labs/securite-reseaux.pdf",
       },
       {
-        title: "Routing & HSRP Configuration",
+        title: "Configuration du routage et de HSRP",
         file: "/pdf/labs/securite-reseaux.pdf",
       },
       {
-        title: "Linux Network Services",
+        title: "Services réseau Linux",
         file: "/pdf/labs/securite-reseaux.pdf",
       },
       {
-        title: "ACL & Security Policies",
+        title: "ACL et politiques de sécurité",
         file: "/pdf/labs/securite-reseaux.pdf",
       },
     ],
